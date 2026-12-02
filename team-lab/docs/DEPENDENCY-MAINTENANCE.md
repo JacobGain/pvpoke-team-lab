@@ -4,6 +4,15 @@ TeamLab uses Dependabot for weekly version discovery and GitHub's repository
 security settings for vulnerability alerts and automated security fixes.
 Routine version maintenance is deliberately separate from production releases.
 
+## 1.5.0 release audit
+
+ESLint still calls the CommonJS `cross-spawn` API. The local
+`tooling/eslint-cross-spawn` adapter maps that API to `cross-spawn` 8.
+Remove the adapter and its override when ESLint uses a patched dependency
+directly. The release also updates the scoped `minimatch` overrides to
+11.0.8, upgrades `typescript-eslint` to 8.74.0, and pins Miniflare's
+`ws` to 8.23.1 until Miniflare selects a patched version.
+
 ## 1.4.0 minimatch security remediation
 
 The inherited 1.3.2 lockfile reported ten moderate development-tool findings

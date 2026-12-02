@@ -1,7 +1,7 @@
 {
   "fixtureVersion": 1,
   "provenance": {
-    "upstreamCommit": "797820327642f49deb8e9706492090ccac680bc7",
+    "upstreamCommit": "a977965d47354ab67c060e4c5941a56e5d13c4f6",
     "scripts": [
       {
         "path": "js/battle/DamageCalculator.js",
@@ -9,7 +9,7 @@
       },
       {
         "path": "js/battle/actions/ActionLogic.js",
-        "sha256": "9a5a7bb28a01c115e18e5b904646f5fb18bf1b17c2bf8757d2d90144ef7d0e30"
+        "sha256": "da33522694637be1fb9c72eb27aac938d7c616d307a8c3017759a27c1844e0f1"
       },
       {
         "path": "js/battle/timeline/TimelineEvent.js",
@@ -40,7 +40,7 @@
         "sha256": "e5e7b41014a1db8e46bebd0ab52f406670904f6d0c5495a11229dfed99eac42e"
       }
     ],
-    "gameMasterSha256": "d8e690f82c24d4037e3bb15ff664b63ff7a11005e8255e40c903e1b01712009b"
+    "gameMasterSha256": "ea67cf3512608939abc39bcaa07d7aee0e7faeaecd436b13183f76cd4664c74b"
   },
   "fixtures": [
     {
@@ -98,7 +98,7 @@
             "shields": 1
           }
         ],
-        "dataVersion": "2026-11-20 17:36:49"
+        "dataVersion": "2026-12-02 00:20:53"
       },
       "expected": {
         "winner": 1,
@@ -183,7 +183,7 @@
             "shields": 1
           }
         ],
-        "dataVersion": "2026-11-20 17:36:49"
+        "dataVersion": "2026-12-02 00:20:53"
       },
       "expected": {
         "winner": 1,
@@ -268,7 +268,7 @@
             "shields": 1
           }
         ],
-        "dataVersion": "2026-11-20 17:36:49"
+        "dataVersion": "2026-12-02 00:20:53"
       },
       "expected": {
         "winner": 1,
@@ -353,7 +353,7 @@
             "shields": 1
           }
         ],
-        "dataVersion": "2026-11-20 17:36:49"
+        "dataVersion": "2026-12-02 00:20:53"
       },
       "expected": {
         "winner": 1,
@@ -438,7 +438,7 @@
             "shields": 1
           }
         ],
-        "dataVersion": "2026-11-20 17:36:49"
+        "dataVersion": "2026-12-02 00:20:53"
       },
       "expected": {
         "winner": 1,
@@ -523,7 +523,7 @@
             "shields": 1
           }
         ],
-        "dataVersion": "2026-11-20 17:36:49"
+        "dataVersion": "2026-12-02 00:20:53"
       },
       "expected": {
         "winner": 1,
@@ -608,7 +608,7 @@
             "shields": 1
           }
         ],
-        "dataVersion": "2026-11-20 17:36:49"
+        "dataVersion": "2026-12-02 00:20:53"
       },
       "expected": {
         "winner": 1,
@@ -693,7 +693,7 @@
             "shields": 1
           }
         ],
-        "dataVersion": "2026-11-20 17:36:49"
+        "dataVersion": "2026-12-02 00:20:53"
       },
       "expected": {
         "winner": 1,
@@ -778,7 +778,7 @@
             "shields": 1
           }
         ],
-        "dataVersion": "2026-11-20 17:36:49"
+        "dataVersion": "2026-12-02 00:20:53"
       },
       "expected": {
         "winner": 0,
@@ -863,7 +863,7 @@
             "shields": 1
           }
         ],
-        "dataVersion": "2026-11-20 17:36:49"
+        "dataVersion": "2026-12-02 00:20:53"
       },
       "expected": {
         "winner": 0,
@@ -948,7 +948,7 @@
             "shields": 1
           }
         ],
-        "dataVersion": "2026-11-20 17:36:49"
+        "dataVersion": "2026-12-02 00:20:53"
       },
       "expected": {
         "winner": 0,
@@ -1033,7 +1033,7 @@
             "shields": 1
           }
         ],
-        "dataVersion": "2026-11-20 17:36:49"
+        "dataVersion": "2026-12-02 00:20:53"
       },
       "expected": {
         "winner": 0,
@@ -1118,7 +1118,7 @@
             "shields": 1
           }
         ],
-        "dataVersion": "2026-11-20 17:36:49"
+        "dataVersion": "2026-12-02 00:20:53"
       },
       "expected": {
         "winner": 0,
@@ -1203,7 +1203,7 @@
             "shields": 1
           }
         ],
-        "dataVersion": "2026-11-20 17:36:49"
+        "dataVersion": "2026-12-02 00:20:53"
       },
       "expected": {
         "winner": 0,
@@ -1288,7 +1288,7 @@
             "shields": 1
           }
         ],
-        "dataVersion": "2026-11-20 17:36:49"
+        "dataVersion": "2026-12-02 00:20:53"
       },
       "expected": {
         "winner": 0,
@@ -1373,7 +1373,7 @@
             "shields": 1
           }
         ],
-        "dataVersion": "2026-11-20 17:36:49"
+        "dataVersion": "2026-12-02 00:20:53"
       },
       "expected": {
         "winner": 0,
@@ -1458,7 +1458,7 @@
             "shields": 1
           }
         ],
-        "dataVersion": "2026-11-20 17:36:49"
+        "dataVersion": "2026-12-02 00:20:53"
       },
       "expected": {
         "winner": 0,
@@ -1543,7 +1543,7 @@
             "shields": 1
           }
         ],
-        "dataVersion": "2026-11-20 17:36:49"
+        "dataVersion": "2026-12-02 00:20:53"
       },
       "expected": {
         "winner": 0,
@@ -1628,7 +1628,7 @@
             "shields": 1
           }
         ],
-        "dataVersion": "2026-11-20 17:36:49"
+        "dataVersion": "2026-12-02 00:20:53"
       },
       "expected": {
         "winner": 0,
@@ -1713,7 +1713,7 @@
             "shields": 1
           }
         ],
-        "dataVersion": "2026-11-20 17:36:49"
+        "dataVersion": "2026-12-02 00:20:53"
       },
       "expected": {
         "winner": 0,
@@ -1798,7 +1798,7 @@
             "shields": 1
           }
         ],
-        "dataVersion": "2026-11-20 17:36:49"
+        "dataVersion": "2026-12-02 00:20:53"
       },
       "expected": {
         "winner": 0,
@@ -1883,7 +1883,7 @@
             "shields": 1
           }
         ],
-        "dataVersion": "2026-11-20 17:36:49"
+        "dataVersion": "2026-12-02 00:20:53"
       },
       "expected": {
         "winner": 0,
@@ -1968,7 +1968,7 @@
             "shields": 1
           }
         ],
-        "dataVersion": "2026-11-20 17:36:49"
+        "dataVersion": "2026-12-02 00:20:53"
       },
       "expected": {
         "winner": 0,
@@ -2053,7 +2053,7 @@
             "shields": 1
           }
         ],
-        "dataVersion": "2026-11-20 17:36:49"
+        "dataVersion": "2026-12-02 00:20:53"
       },
       "expected": {
         "winner": 0,

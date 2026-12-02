@@ -812,6 +812,11 @@ export const pokemonSpriteManifest: Readonly<
     "pokeApiId": 36,
     "match": "exact"
   },
+  "clefable_mega": {
+    "path": "/assets/pokemon/10278.webp",
+    "pokeApiId": 10278,
+    "match": "exact"
+  },
   "clefairy": {
     "path": "/assets/pokemon/35.webp",
     "pokeApiId": 35,
@@ -3830,6 +3835,11 @@ export const pokemonSpriteManifest: Readonly<
   "pyroar": {
     "path": "/assets/pokemon/668.webp",
     "pokeApiId": 668,
+    "match": "exact"
+  },
+  "pyukumuku": {
+    "path": "/assets/pokemon/771.webp",
+    "pokeApiId": 771,
     "match": "exact"
   },
   "quagsire": {
