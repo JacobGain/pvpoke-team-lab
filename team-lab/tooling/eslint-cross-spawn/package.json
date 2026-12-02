@@ -1,0 +1,9 @@
+{
+  "name": "teamlab-eslint-cross-spawn",
+  "version": "1.0.0",
+  "private": true,
+  "main": "index.cjs",
+  "dependencies": {
+    "cross-spawn-v8": "npm:cross-spawn@8.0.0"
+  }
+}

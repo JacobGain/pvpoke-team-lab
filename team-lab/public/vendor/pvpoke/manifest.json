@@ -1,33 +1,33 @@
 {
   "formatVersion": 1,
-  "dataVersion": "2026-11-24 16:56:51",
+  "dataVersion": "2026-12-02 00:20:53",
   "source": "PvPoke pinned season revision",
   "season": {
-    "number": 28,
-    "title": "Twilight Trails",
+    "number": 29,
+    "title": "Daydream Destinations",
     "upstreamBranch": "master",
-    "upstreamCommit": "797820327642f49deb8e9706492090ccac680bc7"
+    "upstreamCommit": "a977965d47354ab67c060e4c5941a56e5d13c4f6"
   },
   "files": {
     "data/gamemaster.json": {
       "source": "data/gamemaster.json",
-      "bytes": 940571,
-      "sha256": "d8e690f82c24d4037e3bb15ff664b63ff7a11005e8255e40c903e1b01712009b"
+      "bytes": 1713654,
+      "sha256": "ea67cf3512608939abc39bcaa07d7aee0e7faeaecd436b13183f76cd4664c74b"
     },
     "data/gamemaster.min.json": {
       "source": "data/gamemaster.min.json",
-      "bytes": 940571,
-      "sha256": "d8e690f82c24d4037e3bb15ff664b63ff7a11005e8255e40c903e1b01712009b"
+      "bytes": 940115,
+      "sha256": "24c4d9f28c3c68fc5ba12e9de51b5b4cc0bd08ee7433114dd984f5b254681a3a"
     },
     "data/groups/great.json": {
       "source": "data/groups/great.json",
-      "bytes": 6422,
-      "sha256": "b4227a9d2e6a7eee6336ec5eb853bb51f9930c8b6d56f17c9fbe3dca478d5e8f"
+      "bytes": 6867,
+      "sha256": "91dacf1847570fa97ad7ab49987673902405b02a8a5057baf6eb3c2de205b1c0"
     },
     "data/groups/ultra.json": {
       "source": "data/groups/ultra.json",
-      "bytes": 6234,
-      "sha256": "fc0b4f37035e2b6079d4587e718e143967156e34ace47549b51cbd4aa41f6cd2"
+      "bytes": 6612,
+      "sha256": "caa944972da31e873686188f240c2d082b43618fea43077a622b957e36a8bcde"
     },
     "data/groups/master.json": {
       "source": "data/groups/master.json",
@@ -36,13 +36,13 @@
     },
     "data/groups/megagreat.json": {
       "source": "data/groups/megagreat.json",
-      "bytes": 7182,
-      "sha256": "cdc12c362bd17c08b1e18500b9dd9c59608462f4e0e452090e1ff7effd3db5e0"
+      "bytes": 8287,
+      "sha256": "d874ca3c1ca642c90b8a168196c924c4a7a6df3a1cb9dbf99492a55023448361"
     },
     "data/groups/megaultra.json": {
       "source": "data/groups/megaultra.json",
-      "bytes": 7151,
-      "sha256": "4a1abc3ae63b422c4feb979f74eb89405c13d1fe49370f877fab4b297145038b"
+      "bytes": 7828,
+      "sha256": "22888f358aa751dbe73fa4c93efd3ce245f2c568406550714d0e6b5a809932c5"
     },
     "data/groups/mega.json": {
       "source": "data/groups/mega.json",
@@ -51,33 +51,33 @@
     },
     "data/rankings/all/overall/rankings-10000.json": {
       "source": "data/rankings/all/overall/rankings-10000.json",
-      "bytes": 445252,
-      "sha256": "1414656157f1d62d773055811d06cf029808cadfcd8eea415366ee10da7d5589"
+      "bytes": 445183,
+      "sha256": "0965d3f2b3562427db1a46cc4d70227fa252b00593dc23ae2b164aa0d3146843"
     },
     "data/rankings/all/overall/rankings-2500.json": {
       "source": "data/rankings/all/overall/rankings-2500.json",
-      "bytes": 896916,
-      "sha256": "4c2fb12f0ab7e9786aa41765997a7bf5a5bb1f6bf9b2c5a55878320e1dfc03a6"
+      "bytes": 901562,
+      "sha256": "1f32fb01039737869f3c1d9bf05e22546e67e0c989ea52acacc2ccc765de1344"
     },
     "data/rankings/all/overall/rankings-1500.json": {
       "source": "data/rankings/all/overall/rankings-1500.json",
-      "bytes": 1206353,
-      "sha256": "5a77353e0b7c9f479a916e517217e8535ac410b87e403c75918e2220e65bc56a"
+      "bytes": 1195356,
+      "sha256": "f6bda85aaa971fed782356a0dab63941bdca73b14f1178c6f7648ed122c9f03a"
     },
     "data/rankings/mega/overall/rankings-1500.json": {
       "source": "data/rankings/mega/overall/rankings-1500.json",
-      "bytes": 1276874,
-      "sha256": "0db3c2118aeb5cdb4f9c83ba6f049b2a3caa87b368b30ce82942a254866e6693"
+      "bytes": 1272986,
+      "sha256": "df6d66949bc5f26f80f8b7b5e06bea86b84e014dc224d9f73a49940701b476dc"
     },
     "data/rankings/mega/overall/rankings-2500.json": {
       "source": "data/rankings/mega/overall/rankings-2500.json",
-      "bytes": 969596,
-      "sha256": "76b8dab32def4c2caf533d1a58184686669fd1176695adcdcf484ab62bce5b8d"
+      "bytes": 976027,
+      "sha256": "9f2764727ab0289f626537655dcb4e07b72c5a44c1a9a917413300df2e28da77"
     },
     "data/rankings/mega/overall/rankings-10000.json": {
       "source": "data/rankings/mega/overall/rankings-10000.json",
-      "bytes": 525632,
-      "sha256": "1e3b85024fc56a0685971a52d1746b5a255fff0754a3dac16481935e26f43516"
+      "bytes": 531240,
+      "sha256": "a522df4358fdbfe14a92fe2d55956ff1cadf025e7fa84afff9e853de62ff0f32"
     },
     "js/libs/jquery-3.3.1.min.js": {
       "source": "js/libs/jquery-3.3.1.min.js",
@@ -91,8 +91,8 @@
     },
     "js/battle/actions/ActionLogic.js": {
       "source": "js/battle/actions/ActionLogic.js",
-      "bytes": 49942,
-      "sha256": "9a5a7bb28a01c115e18e5b904646f5fb18bf1b17c2bf8757d2d90144ef7d0e30"
+      "bytes": 50779,
+      "sha256": "da33522694637be1fb9c72eb27aac938d7c616d307a8c3017759a27c1844e0f1"
     },
     "js/battle/timeline/TimelineEvent.js": {
       "source": "js/battle/timeline/TimelineEvent.js",
@@ -136,13 +136,13 @@
     },
     "data/update-review.json": {
       "source": "generated by scripts/sync-pvpoke-assets.ts",
-      "bytes": 333,
-      "sha256": "adc587d78db57cb88daeafd4833e7e1280c0a1f9126ff6439b3b9967d9bd8c36"
+      "bytes": 908450,
+      "sha256": "7d1aae88dd416b908a340efcac8e20315f0877e0132b71dc8e141eea7f0ad9fb"
     },
     "data/dashboard.json": {
       "source": "generated by scripts/sync-pvpoke-assets.ts",
-      "bytes": 59311,
-      "sha256": "96b8e32407919b5df4d6b79fefe9f1ac1ed32e17e623dd33f39efcb8b9be41dd"
+      "bytes": 59276,
+      "sha256": "08aabd5a77cca8d8e543f6ef8f711c695fc30f883432bbf01aad5d18a081c7a0"
     }
   }
 }
