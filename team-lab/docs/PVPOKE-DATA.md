@@ -1,5 +1,15 @@
 # PvPoke Asset Maintenance
 
+## TeamLab 1.5.0 refresh
+
+PvPoke master switches to Season 29, Daydream Destinations. The December 2
+Game Master releases Mega Clefable and Pyukumuku, rebalances moves, and adds
+Chilling Water+. All six overall rankings and the four Great/Ultra meta groups
+changed. The engine's ActionLogic module now considers eligible self-buffing
+Charged Attacks when the opponent needs multiple attacks to KO. The other nine
+bundled scripts are unchanged. The roster comparison covers November 24
+through December 2.
+
 ## TeamLab 1.4.2 refresh
 
 The November 24 pin corrects unreleased Mega Clefable's Fairy/Flying typing and
@@ -61,11 +71,11 @@ three supported open leagues and their Mega variants.
 
 ## Current pins and supported scope
 
-The active season is **Season 28 — Twilight Trails**. `src/pvpoke/season.ts`
+The active season is **Season 29 — Daydream Destinations**. `src/pvpoke/season.ts`
 sets the active branch to `master` and the reviewed source revision to
-`797820327642f49deb8e9706492090ccac680bc7` (Game Master dated November 24, 2026).
+`a977965d47354ab67c060e4c5941a56e5d13c4f6` (Game Master dated December 2, 2026).
 `UPSTREAM_COMPARISON_COMMIT` is the outgoing revision,
-`a8c817915e2978b433a38317b93dce267b64bde7` (November 20, 2026).
+`797820327642f49deb8e9706492090ccac680bc7` (November 24, 2026).
 
 These pins have different jobs: the active revision supplies runtime assets;
 the outgoing revision supplies the baseline for roster update comparisons.
@@ -88,7 +98,7 @@ root, replacing the sample version and branch name with the next release:
 ```bash
 git switch staging
 git pull --ff-only origin staging
-git switch -c 1.4.2/upstream-data-refresh
+git switch -c 1.5.0/upstream-daydream-destinations
 git fetch upstream master
 git rev-parse upstream/master
 git show HEAD:team-lab/src/pvpoke/season.ts
