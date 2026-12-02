@@ -10,7 +10,7 @@ import { UPSTREAM_COMPARISON_COMMIT } from "./season";
 import updateReview from "../../public/vendor/pvpoke/data/update-review.json";
 import { updateReviewSchema } from "./types/updateReview";
 
-describe("active Season 28 bundle", () => {
+describe("active Season 29 bundle", () => {
   it("ships the roster comparison for the exact outgoing and current pins", () => {
     expect(updateReviewSchema.parse(updateReview)).toMatchObject({
       fromCommit: UPSTREAM_COMPARISON_COMMIT,
@@ -18,13 +18,13 @@ describe("active Season 28 bundle", () => {
       toVersion: gameMaster.timestamp,
     });
   });
-  it("identifies the pinned Twilight Trails revision", () => {
+  it("identifies the pinned Daydream Destinations revision", () => {
     expect(manifest.season).toEqual(ACTIVE_SEASON);
-    expect(gameMaster.timestamp).toBe("2026-11-24 16:56:51");
+    expect(gameMaster.timestamp).toBe("2026-12-02 00:20:53");
     expect(manifest.dataVersion).toBe(gameMaster.timestamp);
   });
 
-  it("uses the season rebalance rather than the outgoing move stats", () => {
+  it("includes the Daydream Destinations move rebalance", () => {
     const moves = new Map(gameMaster.moves.map((move) => [move.moveId, move]));
     expect(moves.get("BITE")).toMatchObject({ power: 2, energyGain: 4 });
     expect(moves.get("BODY_SLAM")).toMatchObject({ power: 65, energy: 40 });
@@ -32,6 +32,9 @@ describe("active Season 28 bundle", () => {
     expect(moves.get("MOONBLAST")).toMatchObject({ power: 90, energy: 50 });
     expect(moves.get("MIRROR_COAT")).toMatchObject({ energy: 45 });
     expect(moves.get("SHADOW_FORCE")).toMatchObject({ energy: 65 });
+    expect(moves.get("SYNCHRONOISE")).toMatchObject({ power: 65, energy: 35 });
+    expect(moves.get("MUD_BOMB")).toMatchObject({ power: 75, energy: 50 });
+    expect(moves.get("CHILLING_WATER_PLUS")).toMatchObject({ isMegaMove: true });
   });
 
   it("includes the October species, releases, and Zoroark move update", () => {
@@ -76,16 +79,25 @@ describe("active Season 28 bundle", () => {
     expect(megaGreat.find((entry) => entry.speciesId === "chandelure_mega")?.moveset).toContain("OMINOUS_WIND_PLUS");
   });
 
-  it("preserves both Mega Clefable corrections in the bundle and roster comparison", () => {
+  it("includes the Mega Clefable and Pyukumuku releases in the roster comparison", () => {
     expect(gameMaster.pokemon.find((entry) => entry.speciesId === "clefable_mega")).toMatchObject({
-      released: false,
+      released: true,
       types: ["fairy", "flying"],
       extraChargedMoves: ["MOONBLAST_PLUS"],
     });
     expect(gameMaster.moves.find((move) => move.moveId === "MOONBLAST_PLUS")).toMatchObject({ isMegaMove: true });
     expect(updateReview.species.clefable_mega.details).toEqual([
-      "Typing changed.",
-      "Move stats changed: Moonblast+.",
+      "Now marked as released.",
+      "Charged move added: Mystical Fire.",
+    ]);
+    expect(gameMaster.pokemon.find((entry) => entry.speciesId === "pyukumuku")).toMatchObject({
+      released: true,
+      fastMoves: ["COUNTER", "SOAK"],
+      chargedMoves: ["MIRROR_COAT"],
+    });
+    expect(updateReview.species.pyukumuku.details).toEqual([
+      "Now marked as released.",
+      "Fast move added: Soak.",
     ]);
   });
 

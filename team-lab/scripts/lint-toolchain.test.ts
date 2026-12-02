@@ -1,7 +1,21 @@
+import { createRequire } from "node:module";
 import { ESLint } from "eslint";
 import { describe, expect, it } from "vitest";
 
 describe("security-patched lint dependency compatibility", () => {
+  it("preserves the CommonJS spawn API used by ESLint", () => {
+    const require = createRequire(import.meta.url);
+    const requireFromEslint = createRequire(require.resolve("eslint"));
+    const spawn = requireFromEslint("cross-spawn") as typeof import("node:child_process").spawn & {
+      sync: typeof import("node:child_process").spawnSync;
+    };
+
+    expect(typeof spawn).toBe("function");
+    const result = spawn.sync(process.execPath, ["--version"], { encoding: "utf8" });
+    expect(result.status).toBe(0);
+    expect(result.stdout.trim()).toBe(process.version);
+  });
+
   it("keeps source/script coverage and generated/vendor exclusions", async () => {
     const eslint = new ESLint();
     for (const file of ["src/domain/pokemon/xl.ts", "src/features/simulation/DuelPage.tsx", "scripts/validate-workflow-security.ts"]) {
