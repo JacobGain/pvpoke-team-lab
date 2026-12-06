@@ -91,7 +91,7 @@ jobs:
     # A staging-preview label opts a trusted stack tip into the shared preview.
     # Dependabot PRs stay excluded even when a maintainer triggers the run.
     if: >-
-      (github.event_name == 'push' && github.ref == 'refs/heads/master') ||
+      ((github.event_name == 'push' || github.event_name == 'workflow_dispatch') && github.ref == 'refs/heads/master') ||
       (github.event_name == 'pull_request' &&
        (github.base_ref == 'staging' || github.base_ref == 'master' ||
         contains(github.event.pull_request.labels.*.name, 'staging-preview')) &&
@@ -107,10 +107,10 @@ jobs:
       deployments: write
     # Both aliases are shared: serialize uploads across different PRs/runs.
     concurrency:
-      group: cloudflare-pages-${{ github.event_name == 'push' && 'master' || 'staging' }}
+      group: cloudflare-pages-${{ github.ref == 'refs/heads/master' && 'master' || 'staging' }}
       cancel-in-progress: false
     environment:
-      name: ${{ github.event_name == 'push' && 'cloudflare-pages' || 'cloudflare-pages-staging' }}
+      name: ${{ github.ref == 'refs/heads/master' && 'cloudflare-pages' || 'cloudflare-pages-staging' }}
       url: ${{ steps.deploy.outputs.deployment-url }}
     outputs:
       origin: ${{ steps.deploy.outputs.deployment-url }}
@@ -147,7 +147,7 @@ jobs:
           command: >-
             pages deploy dist
             --project-name=pvpoke-team-lab
-            --branch=${{ github.event_name == 'push' && 'master' || 'staging' }}
+            --branch=${{ github.ref == 'refs/heads/master' && 'master' || 'staging' }}
             --commit-hash=${{ github.sha }}
             --commit-dirty=false
 
@@ -163,7 +163,7 @@ jobs:
 
   verify-production-canonical-origin:
     name: Verify canonical production origin
-    if: github.event_name == 'push' && github.ref == 'refs/heads/master'
+    if: (github.event_name == 'push' || github.event_name == 'workflow_dispatch') && github.ref == 'refs/heads/master'
     needs: deploy-cloudflare
     permissions:
       contents: read
