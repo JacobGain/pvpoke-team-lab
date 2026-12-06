@@ -16,7 +16,7 @@ interface Workflow {
   }>;
 }
 
-const productionCondition = "github.event_name == 'push' && github.ref == 'refs/heads/master'";
+const productionCondition = "(github.event_name == 'push' || github.event_name == 'workflow_dispatch') && github.ref == 'refs/heads/master'";
 const deploymentCondition = `(${productionCondition}) ||
   (github.event_name == 'pull_request' &&
    (github.base_ref == 'staging' || github.base_ref == 'master' ||
@@ -41,12 +41,12 @@ export function validateDeploymentPolicy(releaseSource: string, codeqlSource: st
 
   const deploy = release.jobs["deploy-cloudflare"];
   assert.ok(deploy, "Keep one shared deployment job.");
-  assert.equal(normalize(deploy.if), normalize(deploymentCondition), "Deploy only master pushes and trusted release-target or explicitly selected preview PRs, never forks or Dependabot.");
+  assert.equal(normalize(deploy.if), normalize(deploymentCondition), "Deploy only master pushes, manual runs on master, and trusted release-target or explicitly selected preview PRs, never forks or Dependabot.");
   assert.equal(deploy.needs, "verify-public-artifact", "Deploy only a verified artifact.");
   assert.equal(release.jobs["verify-public-artifact"]?.name, "Verify public artifact", "Preserve the required branch-protection check.");
-  assert.equal(deploy.environment?.name, "${{ github.event_name == 'push' && 'cloudflare-pages' || 'cloudflare-pages-staging' }}");
+  assert.equal(deploy.environment?.name, "${{ github.ref == 'refs/heads/master' && 'cloudflare-pages' || 'cloudflare-pages-staging' }}");
   assert.deepEqual(deploy.concurrency, {
-    group: "cloudflare-pages-${{ github.event_name == 'push' && 'master' || 'staging' }}",
+    group: "cloudflare-pages-${{ github.ref == 'refs/heads/master' && 'master' || 'staging' }}",
     "cancel-in-progress": false,
   }, "Serialize uploads to shared aliases.");
 
@@ -59,7 +59,7 @@ export function validateDeploymentPolicy(releaseSource: string, codeqlSource: st
   assert.equal(downloads[0]?.with?.name, uploads[0]?.with?.name, "Deploy the artifact tested for this exact merge SHA.");
   const deployments = steps.filter(step => step.uses?.startsWith("cloudflare/wrangler-action@"));
   assert.equal(deployments.length, 1, "Keep one upload implementation for both environments.");
-  assert.ok(String(deployments[0]?.with?.command).includes("--branch=${{ github.event_name == 'push' && 'master' || 'staging' }}"));
+  assert.ok(String(deployments[0]?.with?.command).includes("--branch=${{ github.ref == 'refs/heads/master' && 'master' || 'staging' }}"));
   assert.ok(String(deployments[0]?.with?.command).includes("--commit-hash=${{ github.sha }}"));
 
   const verify = release.jobs["verify-deployment"];
