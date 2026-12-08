@@ -20,7 +20,7 @@ describe("active Season 29 bundle", () => {
   });
   it("identifies the pinned Daydream Destinations revision", () => {
     expect(manifest.season).toEqual(ACTIVE_SEASON);
-    expect(gameMaster.timestamp).toBe("2026-12-02 00:20:53");
+    expect(gameMaster.timestamp).toBe("2026-12-06 22:41:58");
     expect(manifest.dataVersion).toBe(gameMaster.timestamp);
   });
 
@@ -79,26 +79,29 @@ describe("active Season 29 bundle", () => {
     expect(megaGreat.find((entry) => entry.speciesId === "chandelure_mega")?.moveset).toContain("OMINOUS_WIND_PLUS");
   });
 
-  it("includes the Mega Clefable and Pyukumuku releases in the roster comparison", () => {
+  it("retains the Mega Clefable and Pyukumuku releases", () => {
     expect(gameMaster.pokemon.find((entry) => entry.speciesId === "clefable_mega")).toMatchObject({
       released: true,
       types: ["fairy", "flying"],
       extraChargedMoves: ["MOONBLAST_PLUS"],
     });
     expect(gameMaster.moves.find((move) => move.moveId === "MOONBLAST_PLUS")).toMatchObject({ isMegaMove: true });
-    expect(updateReview.species.clefable_mega.details).toEqual([
-      "Now marked as released.",
-      "Charged move added: Mystical Fire.",
-    ]);
     expect(gameMaster.pokemon.find((entry) => entry.speciesId === "pyukumuku")).toMatchObject({
       released: true,
       fastMoves: ["COUNTER", "SOAK"],
       chargedMoves: ["MIRROR_COAT"],
     });
-    expect(updateReview.species.pyukumuku.details).toEqual([
-      "Now marked as released.",
-      "Fast move added: Soak.",
-    ]);
+  });
+
+  it("includes Super Mega Slowbro and its extra attack in the roster comparison", () => {
+    const slowbro = gameMaster.pokemon.find((entry) => entry.speciesId === "slowbro_mega");
+    expect(slowbro?.tags).toContain("supermega");
+    expect(slowbro?.extraChargedMoves).toEqual(["CHILLING_WATER_PLUS"]);
+    expect(megaGreat.find((entry) => entry.speciesId === "slowbro_mega")?.moveset).toContain("CHILLING_WATER_PLUS");
+    expect(updateReview.species.slowbro_mega.details).toContain("Extra charged attack added: Chilling Water+.");
+    expect(updateReview.species.slowbro_mega).toMatchObject({
+      rankings: { "mega-great-league": { before: 542, after: 266 } },
+    });
   });
 
   it("ships the matching rankings for every supported league", () => {

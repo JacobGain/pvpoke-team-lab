@@ -1239,7 +1239,7 @@ async function assertBuildTarget(
   invariant(
     productionState.dataHealthIndicators === 0 &&
       productionState.diagnosticsLinks === 0 &&
-      productionState.favicon.endsWith("/favicon-48x48.png?v=1.5.0") &&
+      productionState.favicon.endsWith("/favicon-48x48.png?v=1.5.1") &&
       productionState.visibleVersions.includes(`v${release.appVersion ?? ""}`),
     `Production exposed diagnostics navigation: ${JSON.stringify(productionState)}.`,
   );
@@ -3127,14 +3127,14 @@ async function runRosterUpdateWorkflow(browser: BrowserWorkflow, visual: VisualR
       const inventoryRequest = transaction.objectStore('inventory').getAll();
       inventoryRequest.onsuccess = () => {
         const record = inventoryRequest.result.find(item => item.speciesId === 'whiscash');
-        record.sourceDataVersion = '2026-11-24 16:56:51';
+        record.sourceDataVersion = '2026-12-02 00:20:53';
         transaction.objectStore('inventory').put(record);
         result = { recordId: record.inventoryId, moves: JSON.stringify(record.currentBuild.moveset) };
       };
       const teamRequest = transaction.objectStore('savedTeams').getAll();
       teamRequest.onsuccess = () => {
         const team = teamRequest.result.find(item => item.name === 'Update Review Team');
-        team.lastAnalyzedDataVersion = '2026-11-24 16:56:51';
+        team.lastAnalyzedDataVersion = '2026-12-02 00:20:53';
         transaction.objectStore('savedTeams').put(team);
         result = { ...result, teamId: team.teamId };
       };
@@ -3146,7 +3146,7 @@ async function runRosterUpdateWorkflow(browser: BrowserWorkflow, visual: VisualR
   await browser.waitFor(`document.querySelector('.roster-update-notice a')?.textContent === 'Review roster updates'`, "roster update reminder");
   await browser.navigate("/updates", "What changed for my roster?");
   await browser.waitFor(`[...document.querySelectorAll('.roster-review-card h3')].some(h => h.textContent === 'Update Review Team')`, "stale team in roster review");
-  invariant(await browser.evaluate(`document.querySelector('.roster-review-summary')?.textContent?.includes('2026-12-02') && document.querySelector('.roster-review-summary')?.textContent?.includes('2026-11-24')`), "The comparison scope dates are missing.");
+  invariant(await browser.evaluate(`document.querySelector('.roster-review-summary')?.textContent?.includes('2026-12-02') && document.querySelector('.roster-review-summary')?.textContent?.includes('2026-12-06')`), "The comparison scope dates are missing.");
   await visual.capture(browser, "roster-updates-desktop", 1440, 1000);
   await browser.setViewport(320, 900);
   await browser.assertNoHorizontalOverflow("roster update review");
@@ -3171,7 +3171,7 @@ async function runRosterUpdateWorkflow(browser: BrowserWorkflow, visual: VisualR
       transaction.onerror = () => { database.close(); reject(transaction.error); };
     };
   })`);
-  invariant(Boolean(analysisStamp.dataVersion && analysisStamp.dataVersion !== '2026-11-24 16:56:51' && analysisStamp.upstreamCommit), `Analysis freshness was not persisted: ${JSON.stringify(analysisStamp)}; page: ${await browser.evaluate<string>(`document.querySelector('.analysis-notice')?.textContent ?? ''`)}`);
+  invariant(Boolean(analysisStamp.dataVersion && analysisStamp.dataVersion !== '2026-12-02 00:20:53' && analysisStamp.upstreamCommit), `Analysis freshness was not persisted: ${JSON.stringify(analysisStamp)}; page: ${await browser.evaluate<string>(`document.querySelector('.analysis-notice')?.textContent ?? ''`)}`);
   await browser.navigate("/updates", "What changed for my roster?");
   await browser.waitFor(`document.querySelector('.roster-review-summary') && ![...document.querySelectorAll('.roster-review-card h3')].some(h => h.textContent === 'Update Review Team')`, "persisted team analysis freshness");
   await browser.clickButton("Dismiss this update reminder");
@@ -3376,7 +3376,7 @@ async function runReleaseNotesWorkflow(browser: BrowserWorkflow, visual: VisualR
     ...document.querySelectorAll(".release-note__heading h2")
   ].map((heading) => heading.textContent?.trim() ?? "")`);
   invariant(
-    releaseHeadings[0] === "Release v1.5.0" &&
+    releaseHeadings[0] === "Release v1.5.1" &&
       releaseHeadings.at(-1) === "Release v0.0.1" &&
       releaseHeadings.indexOf("Release v0.0.10") <
         releaseHeadings.indexOf("Release v0.0.9"),
