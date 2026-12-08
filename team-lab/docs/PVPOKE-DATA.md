@@ -1,5 +1,13 @@
 # PvPoke Asset Maintenance
 
+## TeamLab 1.5.1 refresh
+
+The December 6 snapshot gives Mega Slowbro the Super Mega tag and Chilling
+Water+ as an extra Charged Attack. Open Great and Ultra rankings, all three
+Mega rankings, and the Great League meta group changed. Open Master rankings
+and all ten bundled engine scripts are unchanged. The roster comparison covers
+December 2 through December 6.
+
 ## TeamLab 1.5.0 refresh
 
 PvPoke master switches to Season 29, Daydream Destinations. The December 2
@@ -73,9 +81,9 @@ three supported open leagues and their Mega variants.
 
 The active season is **Season 29 — Daydream Destinations**. `src/pvpoke/season.ts`
 sets the active branch to `master` and the reviewed source revision to
-`a977965d47354ab67c060e4c5941a56e5d13c4f6` (Game Master dated December 2, 2026).
+`5d4008db9147b78bfb744ea8e51341347890a0b7` (Game Master dated December 6, 2026).
 `UPSTREAM_COMPARISON_COMMIT` is the outgoing revision,
-`797820327642f49deb8e9706492090ccac680bc7` (November 24, 2026).
+`a977965d47354ab67c060e4c5941a56e5d13c4f6` (December 2, 2026).
 
 These pins have different jobs: the active revision supplies runtime assets;
 the outgoing revision supplies the baseline for roster update comparisons.

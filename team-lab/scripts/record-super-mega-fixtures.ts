@@ -31,7 +31,7 @@ for (const cpCap of [1500, 2500, 10000] as const) {
     };
   };
   const target = build("azumarill", ["BUBBLE", "ICE_BEAM", "PLAY_ROUGH"]);
-  for (const species of ["sableye_mega", "chandelure_mega"]) {
+  for (const species of ["sableye_mega", "chandelure_mega", "slowbro_mega"]) {
     const published = rankings.find(entry => entry.speciesId === species);
     if (!published) throw new Error(`Missing published fixture source: ${species} at ${cpCap}.`);
     for (const megaLevel of [1, 2, 3, 4] as const) {

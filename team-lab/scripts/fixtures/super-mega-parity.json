@@ -1,7 +1,7 @@
 {
   "fixtureVersion": 1,
   "provenance": {
-    "upstreamCommit": "a977965d47354ab67c060e4c5941a56e5d13c4f6",
+    "upstreamCommit": "5d4008db9147b78bfb744ea8e51341347890a0b7",
     "scripts": [
       {
         "path": "js/battle/DamageCalculator.js",
@@ -40,7 +40,7 @@
         "sha256": "e5e7b41014a1db8e46bebd0ab52f406670904f6d0c5495a11229dfed99eac42e"
       }
     ],
-    "gameMasterSha256": "ea67cf3512608939abc39bcaa07d7aee0e7faeaecd436b13183f76cd4664c74b"
+    "gameMasterSha256": "51e2fdfa03995046f45c33211d418d24e37f9f971514cf01ce229c5592b1a776"
   },
   "fixtures": [
     {
@@ -98,7 +98,7 @@
             "shields": 1
           }
         ],
-        "dataVersion": "2026-12-02 00:20:53"
+        "dataVersion": "2026-12-06 22:41:58"
       },
       "expected": {
         "winner": 1,
@@ -183,7 +183,7 @@
             "shields": 1
           }
         ],
-        "dataVersion": "2026-12-02 00:20:53"
+        "dataVersion": "2026-12-06 22:41:58"
       },
       "expected": {
         "winner": 1,
@@ -268,7 +268,7 @@
             "shields": 1
           }
         ],
-        "dataVersion": "2026-12-02 00:20:53"
+        "dataVersion": "2026-12-06 22:41:58"
       },
       "expected": {
         "winner": 1,
@@ -353,7 +353,7 @@
             "shields": 1
           }
         ],
-        "dataVersion": "2026-12-02 00:20:53"
+        "dataVersion": "2026-12-06 22:41:58"
       },
       "expected": {
         "winner": 1,
@@ -438,7 +438,7 @@
             "shields": 1
           }
         ],
-        "dataVersion": "2026-12-02 00:20:53"
+        "dataVersion": "2026-12-06 22:41:58"
       },
       "expected": {
         "winner": 1,
@@ -523,7 +523,7 @@
             "shields": 1
           }
         ],
-        "dataVersion": "2026-12-02 00:20:53"
+        "dataVersion": "2026-12-06 22:41:58"
       },
       "expected": {
         "winner": 1,
@@ -608,7 +608,7 @@
             "shields": 1
           }
         ],
-        "dataVersion": "2026-12-02 00:20:53"
+        "dataVersion": "2026-12-06 22:41:58"
       },
       "expected": {
         "winner": 1,
@@ -693,7 +693,7 @@
             "shields": 1
           }
         ],
-        "dataVersion": "2026-12-02 00:20:53"
+        "dataVersion": "2026-12-06 22:41:58"
       },
       "expected": {
         "winner": 1,
@@ -718,6 +718,346 @@
             "remainingHp": 30,
             "maximumHp": 191,
             "remainingEnergy": 99,
+            "remainingShields": 0
+          }
+        ]
+      }
+    },
+    {
+      "id": "slowbro_mega-1500-mega-1",
+      "request": {
+        "format": {
+          "id": "mega-great-league",
+          "cpCap": 1500,
+          "cup": "mega",
+          "levelCap": 50
+        },
+        "combatants": [
+          {
+            "build": {
+              "speciesId": "slowbro_mega",
+              "speciesName": "Slowbro (Mega)",
+              "level": 14.5,
+              "cp": 1497,
+              "ivs": {
+                "attack": 7,
+                "defense": 14,
+                "hp": 14
+              },
+              "megaLevel": 1,
+              "fastMoveId": "CONFUSION",
+              "chargedMoveIds": [
+                "DRAIN_PUNCH",
+                "ICE_BEAM"
+              ],
+              "extraChargedMoveId": "CHILLING_WATER_PLUS",
+              "isShadow": false,
+              "source": "meta-default"
+            },
+            "shields": 1
+          },
+          {
+            "build": {
+              "speciesId": "azumarill",
+              "speciesName": "Azumarill",
+              "level": 43,
+              "cp": 1499,
+              "ivs": {
+                "attack": 4,
+                "defense": 15,
+                "hp": 13
+              },
+              "fastMoveId": "BUBBLE",
+              "chargedMoveIds": [
+                "ICE_BEAM",
+                "PLAY_ROUGH"
+              ],
+              "isShadow": false,
+              "source": "meta-default"
+            },
+            "shields": 1
+          }
+        ],
+        "dataVersion": "2026-12-06 22:41:58"
+      },
+      "expected": {
+        "winner": 0,
+        "turnsToWin": [
+          0,
+          62
+        ],
+        "combatants": [
+          {
+            "index": 0,
+            "speciesId": "slowbro_mega",
+            "battleRating": 598,
+            "remainingHp": 23,
+            "maximumHp": 117,
+            "remainingEnergy": 47,
+            "remainingShields": 0
+          },
+          {
+            "index": 1,
+            "speciesId": "azumarill",
+            "battleRating": 401,
+            "remainingHp": 0,
+            "maximumHp": 191,
+            "remainingEnergy": 23,
+            "remainingShields": 0
+          }
+        ]
+      }
+    },
+    {
+      "id": "slowbro_mega-1500-mega-2",
+      "request": {
+        "format": {
+          "id": "mega-great-league",
+          "cpCap": 1500,
+          "cup": "mega",
+          "levelCap": 50
+        },
+        "combatants": [
+          {
+            "build": {
+              "speciesId": "slowbro_mega",
+              "speciesName": "Slowbro (Mega)",
+              "level": 14.5,
+              "cp": 1497,
+              "ivs": {
+                "attack": 7,
+                "defense": 14,
+                "hp": 14
+              },
+              "megaLevel": 2,
+              "fastMoveId": "CONFUSION",
+              "chargedMoveIds": [
+                "DRAIN_PUNCH",
+                "ICE_BEAM"
+              ],
+              "extraChargedMoveId": "CHILLING_WATER_PLUS",
+              "isShadow": false,
+              "source": "meta-default"
+            },
+            "shields": 1
+          },
+          {
+            "build": {
+              "speciesId": "azumarill",
+              "speciesName": "Azumarill",
+              "level": 43,
+              "cp": 1499,
+              "ivs": {
+                "attack": 4,
+                "defense": 15,
+                "hp": 13
+              },
+              "fastMoveId": "BUBBLE",
+              "chargedMoveIds": [
+                "ICE_BEAM",
+                "PLAY_ROUGH"
+              ],
+              "isShadow": false,
+              "source": "meta-default"
+            },
+            "shields": 1
+          }
+        ],
+        "dataVersion": "2026-12-06 22:41:58"
+      },
+      "expected": {
+        "winner": 0,
+        "turnsToWin": [
+          0,
+          59
+        ],
+        "combatants": [
+          {
+            "index": 0,
+            "speciesId": "slowbro_mega",
+            "battleRating": 568,
+            "remainingHp": 16,
+            "maximumHp": 117,
+            "remainingEnergy": 8,
+            "remainingShields": 0
+          },
+          {
+            "index": 1,
+            "speciesId": "azumarill",
+            "battleRating": 431,
+            "remainingHp": 0,
+            "maximumHp": 191,
+            "remainingEnergy": 7,
+            "remainingShields": 0
+          }
+        ]
+      }
+    },
+    {
+      "id": "slowbro_mega-1500-mega-3",
+      "request": {
+        "format": {
+          "id": "mega-great-league",
+          "cpCap": 1500,
+          "cup": "mega",
+          "levelCap": 50
+        },
+        "combatants": [
+          {
+            "build": {
+              "speciesId": "slowbro_mega",
+              "speciesName": "Slowbro (Mega)",
+              "level": 14.5,
+              "cp": 1497,
+              "ivs": {
+                "attack": 7,
+                "defense": 14,
+                "hp": 14
+              },
+              "megaLevel": 3,
+              "fastMoveId": "CONFUSION",
+              "chargedMoveIds": [
+                "DRAIN_PUNCH",
+                "ICE_BEAM"
+              ],
+              "extraChargedMoveId": "CHILLING_WATER_PLUS",
+              "isShadow": false,
+              "source": "meta-default"
+            },
+            "shields": 1
+          },
+          {
+            "build": {
+              "speciesId": "azumarill",
+              "speciesName": "Azumarill",
+              "level": 43,
+              "cp": 1499,
+              "ivs": {
+                "attack": 4,
+                "defense": 15,
+                "hp": 13
+              },
+              "fastMoveId": "BUBBLE",
+              "chargedMoveIds": [
+                "ICE_BEAM",
+                "PLAY_ROUGH"
+              ],
+              "isShadow": false,
+              "source": "meta-default"
+            },
+            "shields": 1
+          }
+        ],
+        "dataVersion": "2026-12-06 22:41:58"
+      },
+      "expected": {
+        "winner": 0,
+        "turnsToWin": [
+          0,
+          59
+        ],
+        "combatants": [
+          {
+            "index": 0,
+            "speciesId": "slowbro_mega",
+            "battleRating": 568,
+            "remainingHp": 16,
+            "maximumHp": 117,
+            "remainingEnergy": 8,
+            "remainingShields": 0
+          },
+          {
+            "index": 1,
+            "speciesId": "azumarill",
+            "battleRating": 431,
+            "remainingHp": 0,
+            "maximumHp": 191,
+            "remainingEnergy": 7,
+            "remainingShields": 0
+          }
+        ]
+      }
+    },
+    {
+      "id": "slowbro_mega-1500-mega-4",
+      "request": {
+        "format": {
+          "id": "mega-great-league",
+          "cpCap": 1500,
+          "cup": "mega",
+          "levelCap": 50
+        },
+        "combatants": [
+          {
+            "build": {
+              "speciesId": "slowbro_mega",
+              "speciesName": "Slowbro (Mega)",
+              "level": 14.5,
+              "cp": 1497,
+              "ivs": {
+                "attack": 7,
+                "defense": 14,
+                "hp": 14
+              },
+              "megaLevel": 4,
+              "fastMoveId": "CONFUSION",
+              "chargedMoveIds": [
+                "DRAIN_PUNCH",
+                "ICE_BEAM"
+              ],
+              "extraChargedMoveId": "CHILLING_WATER_PLUS",
+              "isShadow": false,
+              "source": "meta-default"
+            },
+            "shields": 1
+          },
+          {
+            "build": {
+              "speciesId": "azumarill",
+              "speciesName": "Azumarill",
+              "level": 43,
+              "cp": 1499,
+              "ivs": {
+                "attack": 4,
+                "defense": 15,
+                "hp": 13
+              },
+              "fastMoveId": "BUBBLE",
+              "chargedMoveIds": [
+                "ICE_BEAM",
+                "PLAY_ROUGH"
+              ],
+              "isShadow": false,
+              "source": "meta-default"
+            },
+            "shields": 1
+          }
+        ],
+        "dataVersion": "2026-12-06 22:41:58"
+      },
+      "expected": {
+        "winner": 0,
+        "turnsToWin": [
+          0,
+          59
+        ],
+        "combatants": [
+          {
+            "index": 0,
+            "speciesId": "slowbro_mega",
+            "battleRating": 568,
+            "remainingHp": 16,
+            "maximumHp": 117,
+            "remainingEnergy": 8,
+            "remainingShields": 0
+          },
+          {
+            "index": 1,
+            "speciesId": "azumarill",
+            "battleRating": 431,
+            "remainingHp": 0,
+            "maximumHp": 191,
+            "remainingEnergy": 7,
             "remainingShields": 0
           }
         ]
@@ -778,7 +1118,7 @@
             "shields": 1
           }
         ],
-        "dataVersion": "2026-12-02 00:20:53"
+        "dataVersion": "2026-12-06 22:41:58"
       },
       "expected": {
         "winner": 0,
@@ -863,7 +1203,7 @@
             "shields": 1
           }
         ],
-        "dataVersion": "2026-12-02 00:20:53"
+        "dataVersion": "2026-12-06 22:41:58"
       },
       "expected": {
         "winner": 0,
@@ -948,7 +1288,7 @@
             "shields": 1
           }
         ],
-        "dataVersion": "2026-12-02 00:20:53"
+        "dataVersion": "2026-12-06 22:41:58"
       },
       "expected": {
         "winner": 0,
@@ -1033,7 +1373,7 @@
             "shields": 1
           }
         ],
-        "dataVersion": "2026-12-02 00:20:53"
+        "dataVersion": "2026-12-06 22:41:58"
       },
       "expected": {
         "winner": 0,
@@ -1118,7 +1458,7 @@
             "shields": 1
           }
         ],
-        "dataVersion": "2026-12-02 00:20:53"
+        "dataVersion": "2026-12-06 22:41:58"
       },
       "expected": {
         "winner": 0,
@@ -1203,7 +1543,7 @@
             "shields": 1
           }
         ],
-        "dataVersion": "2026-12-02 00:20:53"
+        "dataVersion": "2026-12-06 22:41:58"
       },
       "expected": {
         "winner": 0,
@@ -1288,7 +1628,7 @@
             "shields": 1
           }
         ],
-        "dataVersion": "2026-12-02 00:20:53"
+        "dataVersion": "2026-12-06 22:41:58"
       },
       "expected": {
         "winner": 0,
@@ -1373,7 +1713,7 @@
             "shields": 1
           }
         ],
-        "dataVersion": "2026-12-02 00:20:53"
+        "dataVersion": "2026-12-06 22:41:58"
       },
       "expected": {
         "winner": 0,
@@ -1398,6 +1738,342 @@
             "remainingHp": 0,
             "maximumHp": 201,
             "remainingEnergy": 55,
+            "remainingShields": 0
+          }
+        ]
+      }
+    },
+    {
+      "id": "slowbro_mega-2500-mega-1",
+      "request": {
+        "format": {
+          "id": "mega-ultra-league",
+          "cpCap": 2500,
+          "cup": "mega",
+          "levelCap": 50
+        },
+        "combatants": [
+          {
+            "build": {
+              "speciesId": "slowbro_mega",
+              "speciesName": "Slowbro (Mega)",
+              "level": 24.5,
+              "cp": 2497,
+              "ivs": {
+                "attack": 4,
+                "defense": 15,
+                "hp": 13
+              },
+              "megaLevel": 1,
+              "fastMoveId": "CONFUSION",
+              "chargedMoveIds": [
+                "DRAIN_PUNCH",
+                "ICE_BEAM"
+              ],
+              "isShadow": false,
+              "source": "meta-default"
+            },
+            "shields": 1
+          },
+          {
+            "build": {
+              "speciesId": "azumarill",
+              "speciesName": "Azumarill",
+              "level": 50,
+              "cp": 1795,
+              "ivs": {
+                "attack": 15,
+                "defense": 15,
+                "hp": 15
+              },
+              "fastMoveId": "BUBBLE",
+              "chargedMoveIds": [
+                "ICE_BEAM",
+                "PLAY_ROUGH"
+              ],
+              "isShadow": false,
+              "source": "meta-default"
+            },
+            "shields": 1
+          }
+        ],
+        "dataVersion": "2026-12-06 22:41:58"
+      },
+      "expected": {
+        "winner": 0,
+        "turnsToWin": [
+          0,
+          52
+        ],
+        "combatants": [
+          {
+            "index": 0,
+            "speciesId": "slowbro_mega",
+            "battleRating": 768,
+            "remainingHp": 81,
+            "maximumHp": 151,
+            "remainingEnergy": 19,
+            "remainingShields": 0
+          },
+          {
+            "index": 1,
+            "speciesId": "azumarill",
+            "battleRating": 231,
+            "remainingHp": 0,
+            "maximumHp": 201,
+            "remainingEnergy": 45,
+            "remainingShields": 0
+          }
+        ]
+      }
+    },
+    {
+      "id": "slowbro_mega-2500-mega-2",
+      "request": {
+        "format": {
+          "id": "mega-ultra-league",
+          "cpCap": 2500,
+          "cup": "mega",
+          "levelCap": 50
+        },
+        "combatants": [
+          {
+            "build": {
+              "speciesId": "slowbro_mega",
+              "speciesName": "Slowbro (Mega)",
+              "level": 24.5,
+              "cp": 2497,
+              "ivs": {
+                "attack": 4,
+                "defense": 15,
+                "hp": 13
+              },
+              "megaLevel": 2,
+              "fastMoveId": "CONFUSION",
+              "chargedMoveIds": [
+                "DRAIN_PUNCH",
+                "ICE_BEAM"
+              ],
+              "isShadow": false,
+              "source": "meta-default"
+            },
+            "shields": 1
+          },
+          {
+            "build": {
+              "speciesId": "azumarill",
+              "speciesName": "Azumarill",
+              "level": 50,
+              "cp": 1795,
+              "ivs": {
+                "attack": 15,
+                "defense": 15,
+                "hp": 15
+              },
+              "fastMoveId": "BUBBLE",
+              "chargedMoveIds": [
+                "ICE_BEAM",
+                "PLAY_ROUGH"
+              ],
+              "isShadow": false,
+              "source": "meta-default"
+            },
+            "shields": 1
+          }
+        ],
+        "dataVersion": "2026-12-06 22:41:58"
+      },
+      "expected": {
+        "winner": 0,
+        "turnsToWin": [
+          0,
+          52
+        ],
+        "combatants": [
+          {
+            "index": 0,
+            "speciesId": "slowbro_mega",
+            "battleRating": 768,
+            "remainingHp": 81,
+            "maximumHp": 151,
+            "remainingEnergy": 19,
+            "remainingShields": 0
+          },
+          {
+            "index": 1,
+            "speciesId": "azumarill",
+            "battleRating": 231,
+            "remainingHp": 0,
+            "maximumHp": 201,
+            "remainingEnergy": 45,
+            "remainingShields": 0
+          }
+        ]
+      }
+    },
+    {
+      "id": "slowbro_mega-2500-mega-3",
+      "request": {
+        "format": {
+          "id": "mega-ultra-league",
+          "cpCap": 2500,
+          "cup": "mega",
+          "levelCap": 50
+        },
+        "combatants": [
+          {
+            "build": {
+              "speciesId": "slowbro_mega",
+              "speciesName": "Slowbro (Mega)",
+              "level": 24.5,
+              "cp": 2497,
+              "ivs": {
+                "attack": 4,
+                "defense": 15,
+                "hp": 13
+              },
+              "megaLevel": 3,
+              "fastMoveId": "CONFUSION",
+              "chargedMoveIds": [
+                "DRAIN_PUNCH",
+                "ICE_BEAM"
+              ],
+              "isShadow": false,
+              "source": "meta-default"
+            },
+            "shields": 1
+          },
+          {
+            "build": {
+              "speciesId": "azumarill",
+              "speciesName": "Azumarill",
+              "level": 50,
+              "cp": 1795,
+              "ivs": {
+                "attack": 15,
+                "defense": 15,
+                "hp": 15
+              },
+              "fastMoveId": "BUBBLE",
+              "chargedMoveIds": [
+                "ICE_BEAM",
+                "PLAY_ROUGH"
+              ],
+              "isShadow": false,
+              "source": "meta-default"
+            },
+            "shields": 1
+          }
+        ],
+        "dataVersion": "2026-12-06 22:41:58"
+      },
+      "expected": {
+        "winner": 0,
+        "turnsToWin": [
+          0,
+          52
+        ],
+        "combatants": [
+          {
+            "index": 0,
+            "speciesId": "slowbro_mega",
+            "battleRating": 768,
+            "remainingHp": 81,
+            "maximumHp": 151,
+            "remainingEnergy": 19,
+            "remainingShields": 0
+          },
+          {
+            "index": 1,
+            "speciesId": "azumarill",
+            "battleRating": 231,
+            "remainingHp": 0,
+            "maximumHp": 201,
+            "remainingEnergy": 45,
+            "remainingShields": 0
+          }
+        ]
+      }
+    },
+    {
+      "id": "slowbro_mega-2500-mega-4",
+      "request": {
+        "format": {
+          "id": "mega-ultra-league",
+          "cpCap": 2500,
+          "cup": "mega",
+          "levelCap": 50
+        },
+        "combatants": [
+          {
+            "build": {
+              "speciesId": "slowbro_mega",
+              "speciesName": "Slowbro (Mega)",
+              "level": 24.5,
+              "cp": 2497,
+              "ivs": {
+                "attack": 4,
+                "defense": 15,
+                "hp": 13
+              },
+              "megaLevel": 4,
+              "fastMoveId": "CONFUSION",
+              "chargedMoveIds": [
+                "DRAIN_PUNCH",
+                "ICE_BEAM"
+              ],
+              "isShadow": false,
+              "source": "meta-default"
+            },
+            "shields": 1
+          },
+          {
+            "build": {
+              "speciesId": "azumarill",
+              "speciesName": "Azumarill",
+              "level": 50,
+              "cp": 1795,
+              "ivs": {
+                "attack": 15,
+                "defense": 15,
+                "hp": 15
+              },
+              "fastMoveId": "BUBBLE",
+              "chargedMoveIds": [
+                "ICE_BEAM",
+                "PLAY_ROUGH"
+              ],
+              "isShadow": false,
+              "source": "meta-default"
+            },
+            "shields": 1
+          }
+        ],
+        "dataVersion": "2026-12-06 22:41:58"
+      },
+      "expected": {
+        "winner": 0,
+        "turnsToWin": [
+          0,
+          52
+        ],
+        "combatants": [
+          {
+            "index": 0,
+            "speciesId": "slowbro_mega",
+            "battleRating": 768,
+            "remainingHp": 81,
+            "maximumHp": 151,
+            "remainingEnergy": 19,
+            "remainingShields": 0
+          },
+          {
+            "index": 1,
+            "speciesId": "azumarill",
+            "battleRating": 231,
+            "remainingHp": 0,
+            "maximumHp": 201,
+            "remainingEnergy": 45,
             "remainingShields": 0
           }
         ]
@@ -1458,7 +2134,7 @@
             "shields": 1
           }
         ],
-        "dataVersion": "2026-12-02 00:20:53"
+        "dataVersion": "2026-12-06 22:41:58"
       },
       "expected": {
         "winner": 0,
@@ -1543,7 +2219,7 @@
             "shields": 1
           }
         ],
-        "dataVersion": "2026-12-02 00:20:53"
+        "dataVersion": "2026-12-06 22:41:58"
       },
       "expected": {
         "winner": 0,
@@ -1628,7 +2304,7 @@
             "shields": 1
           }
         ],
-        "dataVersion": "2026-12-02 00:20:53"
+        "dataVersion": "2026-12-06 22:41:58"
       },
       "expected": {
         "winner": 0,
@@ -1713,7 +2389,7 @@
             "shields": 1
           }
         ],
-        "dataVersion": "2026-12-02 00:20:53"
+        "dataVersion": "2026-12-06 22:41:58"
       },
       "expected": {
         "winner": 0,
@@ -1798,7 +2474,7 @@
             "shields": 1
           }
         ],
-        "dataVersion": "2026-12-02 00:20:53"
+        "dataVersion": "2026-12-06 22:41:58"
       },
       "expected": {
         "winner": 0,
@@ -1883,7 +2559,7 @@
             "shields": 1
           }
         ],
-        "dataVersion": "2026-12-02 00:20:53"
+        "dataVersion": "2026-12-06 22:41:58"
       },
       "expected": {
         "winner": 0,
@@ -1968,7 +2644,7 @@
             "shields": 1
           }
         ],
-        "dataVersion": "2026-12-02 00:20:53"
+        "dataVersion": "2026-12-06 22:41:58"
       },
       "expected": {
         "winner": 0,
@@ -2053,7 +2729,7 @@
             "shields": 1
           }
         ],
-        "dataVersion": "2026-12-02 00:20:53"
+        "dataVersion": "2026-12-06 22:41:58"
       },
       "expected": {
         "winner": 0,
@@ -2078,6 +2754,346 @@
             "remainingHp": 0,
             "maximumHp": 201,
             "remainingEnergy": 33,
+            "remainingShields": 0
+          }
+        ]
+      }
+    },
+    {
+      "id": "slowbro_mega-10000-mega-1",
+      "request": {
+        "format": {
+          "id": "mega-master-league",
+          "cpCap": 10000,
+          "cup": "mega",
+          "levelCap": 50
+        },
+        "combatants": [
+          {
+            "build": {
+              "speciesId": "slowbro_mega",
+              "speciesName": "Slowbro (Mega)",
+              "level": 50,
+              "cp": 4245,
+              "ivs": {
+                "attack": 15,
+                "defense": 15,
+                "hp": 15
+              },
+              "megaLevel": 1,
+              "fastMoveId": "CONFUSION",
+              "chargedMoveIds": [
+                "DRAIN_PUNCH",
+                "ICE_BEAM"
+              ],
+              "extraChargedMoveId": "CHILLING_WATER_PLUS",
+              "isShadow": false,
+              "source": "meta-default"
+            },
+            "shields": 1
+          },
+          {
+            "build": {
+              "speciesId": "azumarill",
+              "speciesName": "Azumarill",
+              "level": 50,
+              "cp": 1795,
+              "ivs": {
+                "attack": 15,
+                "defense": 15,
+                "hp": 15
+              },
+              "fastMoveId": "BUBBLE",
+              "chargedMoveIds": [
+                "ICE_BEAM",
+                "PLAY_ROUGH"
+              ],
+              "isShadow": false,
+              "source": "meta-default"
+            },
+            "shields": 1
+          }
+        ],
+        "dataVersion": "2026-12-06 22:41:58"
+      },
+      "expected": {
+        "winner": 0,
+        "turnsToWin": [
+          0,
+          43
+        ],
+        "combatants": [
+          {
+            "index": 0,
+            "speciesId": "slowbro_mega",
+            "battleRating": 865,
+            "remainingHp": 142,
+            "maximumHp": 194,
+            "remainingEnergy": 31,
+            "remainingShields": 0
+          },
+          {
+            "index": 1,
+            "speciesId": "azumarill",
+            "battleRating": 134,
+            "remainingHp": 0,
+            "maximumHp": 201,
+            "remainingEnergy": 12,
+            "remainingShields": 0
+          }
+        ]
+      }
+    },
+    {
+      "id": "slowbro_mega-10000-mega-2",
+      "request": {
+        "format": {
+          "id": "mega-master-league",
+          "cpCap": 10000,
+          "cup": "mega",
+          "levelCap": 50
+        },
+        "combatants": [
+          {
+            "build": {
+              "speciesId": "slowbro_mega",
+              "speciesName": "Slowbro (Mega)",
+              "level": 50,
+              "cp": 4245,
+              "ivs": {
+                "attack": 15,
+                "defense": 15,
+                "hp": 15
+              },
+              "megaLevel": 2,
+              "fastMoveId": "CONFUSION",
+              "chargedMoveIds": [
+                "DRAIN_PUNCH",
+                "ICE_BEAM"
+              ],
+              "extraChargedMoveId": "CHILLING_WATER_PLUS",
+              "isShadow": false,
+              "source": "meta-default"
+            },
+            "shields": 1
+          },
+          {
+            "build": {
+              "speciesId": "azumarill",
+              "speciesName": "Azumarill",
+              "level": 50,
+              "cp": 1795,
+              "ivs": {
+                "attack": 15,
+                "defense": 15,
+                "hp": 15
+              },
+              "fastMoveId": "BUBBLE",
+              "chargedMoveIds": [
+                "ICE_BEAM",
+                "PLAY_ROUGH"
+              ],
+              "isShadow": false,
+              "source": "meta-default"
+            },
+            "shields": 1
+          }
+        ],
+        "dataVersion": "2026-12-06 22:41:58"
+      },
+      "expected": {
+        "winner": 0,
+        "turnsToWin": [
+          0,
+          43
+        ],
+        "combatants": [
+          {
+            "index": 0,
+            "speciesId": "slowbro_mega",
+            "battleRating": 865,
+            "remainingHp": 142,
+            "maximumHp": 194,
+            "remainingEnergy": 31,
+            "remainingShields": 0
+          },
+          {
+            "index": 1,
+            "speciesId": "azumarill",
+            "battleRating": 134,
+            "remainingHp": 0,
+            "maximumHp": 201,
+            "remainingEnergy": 12,
+            "remainingShields": 0
+          }
+        ]
+      }
+    },
+    {
+      "id": "slowbro_mega-10000-mega-3",
+      "request": {
+        "format": {
+          "id": "mega-master-league",
+          "cpCap": 10000,
+          "cup": "mega",
+          "levelCap": 50
+        },
+        "combatants": [
+          {
+            "build": {
+              "speciesId": "slowbro_mega",
+              "speciesName": "Slowbro (Mega)",
+              "level": 50,
+              "cp": 4245,
+              "ivs": {
+                "attack": 15,
+                "defense": 15,
+                "hp": 15
+              },
+              "megaLevel": 3,
+              "fastMoveId": "CONFUSION",
+              "chargedMoveIds": [
+                "DRAIN_PUNCH",
+                "ICE_BEAM"
+              ],
+              "extraChargedMoveId": "CHILLING_WATER_PLUS",
+              "isShadow": false,
+              "source": "meta-default"
+            },
+            "shields": 1
+          },
+          {
+            "build": {
+              "speciesId": "azumarill",
+              "speciesName": "Azumarill",
+              "level": 50,
+              "cp": 1795,
+              "ivs": {
+                "attack": 15,
+                "defense": 15,
+                "hp": 15
+              },
+              "fastMoveId": "BUBBLE",
+              "chargedMoveIds": [
+                "ICE_BEAM",
+                "PLAY_ROUGH"
+              ],
+              "isShadow": false,
+              "source": "meta-default"
+            },
+            "shields": 1
+          }
+        ],
+        "dataVersion": "2026-12-06 22:41:58"
+      },
+      "expected": {
+        "winner": 0,
+        "turnsToWin": [
+          0,
+          41
+        ],
+        "combatants": [
+          {
+            "index": 0,
+            "speciesId": "slowbro_mega",
+            "battleRating": 878,
+            "remainingHp": 147,
+            "maximumHp": 194,
+            "remainingEnergy": 46,
+            "remainingShields": 0
+          },
+          {
+            "index": 1,
+            "speciesId": "azumarill",
+            "battleRating": 121,
+            "remainingHp": 0,
+            "maximumHp": 201,
+            "remainingEnergy": 12,
+            "remainingShields": 0
+          }
+        ]
+      }
+    },
+    {
+      "id": "slowbro_mega-10000-mega-4",
+      "request": {
+        "format": {
+          "id": "mega-master-league",
+          "cpCap": 10000,
+          "cup": "mega",
+          "levelCap": 50
+        },
+        "combatants": [
+          {
+            "build": {
+              "speciesId": "slowbro_mega",
+              "speciesName": "Slowbro (Mega)",
+              "level": 50,
+              "cp": 4245,
+              "ivs": {
+                "attack": 15,
+                "defense": 15,
+                "hp": 15
+              },
+              "megaLevel": 4,
+              "fastMoveId": "CONFUSION",
+              "chargedMoveIds": [
+                "DRAIN_PUNCH",
+                "ICE_BEAM"
+              ],
+              "extraChargedMoveId": "CHILLING_WATER_PLUS",
+              "isShadow": false,
+              "source": "meta-default"
+            },
+            "shields": 1
+          },
+          {
+            "build": {
+              "speciesId": "azumarill",
+              "speciesName": "Azumarill",
+              "level": 50,
+              "cp": 1795,
+              "ivs": {
+                "attack": 15,
+                "defense": 15,
+                "hp": 15
+              },
+              "fastMoveId": "BUBBLE",
+              "chargedMoveIds": [
+                "ICE_BEAM",
+                "PLAY_ROUGH"
+              ],
+              "isShadow": false,
+              "source": "meta-default"
+            },
+            "shields": 1
+          }
+        ],
+        "dataVersion": "2026-12-06 22:41:58"
+      },
+      "expected": {
+        "winner": 0,
+        "turnsToWin": [
+          0,
+          41
+        ],
+        "combatants": [
+          {
+            "index": 0,
+            "speciesId": "slowbro_mega",
+            "battleRating": 878,
+            "remainingHp": 147,
+            "maximumHp": 194,
+            "remainingEnergy": 46,
+            "remainingShields": 0
+          },
+          {
+            "index": 1,
+            "speciesId": "azumarill",
+            "battleRating": 121,
+            "remainingHp": 0,
+            "maximumHp": 201,
+            "remainingEnergy": 12,
             "remainingShields": 0
           }
         ]
