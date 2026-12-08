@@ -58,7 +58,7 @@ describe("Super Mega build contracts", () => {
     const build = createMetaDefaultBuild(greatCatalog.entries.find(entry => entry.speciesId === sableye.speciesId)!)!;
     expect(build).toMatchObject({ megaLevel: 4, level: 29, extraChargedMoveId: "NIGHT_SHADE_PLUS" });
     expect(build.chargedMoveIds).toHaveLength(2);
-    expect(greatCatalog.entries.find(entry => entry.speciesId === sableye.speciesId)?.ranking?.moveUsage?.extraChargedMoves).toContainEqual({ moveId: "NIGHT_SHADE_PLUS", uses: 31369 });
+    expect(greatCatalog.entries.find(entry => entry.speciesId === sableye.speciesId)?.ranking?.moveUsage?.extraChargedMoves).toContainEqual({ moveId: "NIGHT_SHADE_PLUS", uses: 31481 });
     expect(sableye.chargedMoves.some(move => move.id === build.extraChargedMoveId)).toBe(false);
     expect(sableye.extraChargedMoves?.[0]?.isMegaMove).toBe(true);
     expect(createMetaDefaultBuild(sableye)).toMatchObject({ level: 50, megaLevel: 4, extraChargedMoveId: "NIGHT_SHADE_PLUS" });
@@ -98,7 +98,10 @@ describe("Super Mega build contracts", () => {
   it("keeps historical migration defaults pinned and caps non-Super builds independently", () => {
     expect(LEGACY_MEGA_LEVELS).toEqual(Object.fromEntries(gameMaster.pokemon
       .filter(pokemon => pokemon.tags?.includes("mega") && pokemon.speciesId !== "clefable_mega")
-      .map(pokemon => [pokemon.speciesId, pokemon.tags?.includes("supermega") ? 4 : 3])));
+      .map(pokemon => [pokemon.speciesId, pokemon.speciesId !== "slowbro_mega" && pokemon.tags?.includes("supermega") ? 4 : 3])));
+    expect(LEGACY_MEGA_LEVELS.slowbro_mega).toBe(3);
+    expect(createMetaDefaultBuild(catalog.entries.find(entry => entry.speciesId === "slowbro_mega")!))
+      .toMatchObject({ megaLevel: 4, extraChargedMoveId: "CHILLING_WATER_PLUS" });
     const cp = calculateCombatPower(sableye.baseStats, ivs, 52);
     expect(inferCombatPowerLevel(sableye, ivs, cp, 4).matches.map(match => match.level)).toEqual([52]);
     expect(inferCombatPowerLevel(sableye, ivs, cp, 3).status).toBe("no-match");
