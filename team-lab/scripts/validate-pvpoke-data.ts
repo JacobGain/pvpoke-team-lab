@@ -110,7 +110,14 @@ for (const [name, cp, group, id] of [["Great", 1500, "megagreat", "mega-great-le
 }
 
 const dashboardData = dashboardDataSchema.parse(await readJson("dashboard.json"));
-console.log(`Dashboard species names: ${Object.keys(dashboardData.speciesNames).length}\nDashboard leaders: ${Object.values(dashboardData.leaders).flat().length}`);
+const dashboardLeaders = Object.values(dashboardData.leaders).flat();
+const gameMasterNames = new Map(gameMaster.pokemon.map(pokemon => [pokemon.speciesId, pokemon.speciesName]));
+for (const leader of dashboardLeaders) {
+  if (leader.speciesName !== gameMasterNames.get(leader.speciesId)) {
+    throw new Error(`Dashboard leader ${leader.speciesId} does not use its Game Master name.`);
+  }
+}
+console.log(`Dashboard species names: ${Object.keys(dashboardData.speciesNames).length}\nDashboard leaders: ${dashboardLeaders.length}`);
 const updateReview = updateReviewSchema.parse(await readJson("update-review.json"));
 if (updateReview.toVersion !== gameMaster.timestamp) throw new Error("Roster update review does not match the current Game Master.");
 console.log(`Roster update comparison: ${updateReview.fromVersion} → ${updateReview.toVersion}`);
