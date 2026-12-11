@@ -166,15 +166,7 @@ export function InventoryPage() {
       />
 
       <section className="inventory-controls" aria-label="Inventory filters">
-        <label className="inventory-filter__eligibility">
-          <span>League eligibility</span>
-          <select value={leagueFilter} onChange={(event) => setLeagueFilter(event.target.value as "preferred" | "eligible" | "all")}>
-            <option value="preferred">Best fit for {league.shortTitle}</option>
-            <option value="eligible">Eligible for {league.shortTitle}</option>
-            <option value="all">All owned Pokémon</option>
-          </select>
-        </label>
-        <label className="inventory-filter__search">
+        <label>
           <span>Search species or notes</span>
           <input
             type="search"
@@ -185,7 +177,15 @@ export function InventoryPage() {
             placeholder="Azumarill or tournament"
           />
         </label>
-        <label className="inventory-filter__status">
+        <label>
+          <span>League eligibility</span>
+          <select value={leagueFilter} onChange={(event) => setLeagueFilter(event.target.value as "preferred" | "eligible" | "all")}>
+            <option value="preferred">Best fit for {league.shortTitle}</option>
+            <option value="eligible">Eligible for {league.shortTitle}</option>
+            <option value="all">All owned Pokémon</option>
+          </select>
+        </label>
+        <label>
           <span>Build status</span>
           <select
             value={status}
@@ -202,7 +202,7 @@ export function InventoryPage() {
             <option value="planned">Planned</option>
           </select>
         </label>
-        <label className="inventory-filter__sort">
+        <label>
           <span>Sort</span>
           <select
             value={sort}

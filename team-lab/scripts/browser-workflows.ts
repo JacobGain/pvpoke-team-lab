@@ -2158,6 +2158,19 @@ async function runCriticalWorkflows(
   );
   await assertStickyControls(browser, ".inventory-controls", 1440);
   await assertStickyControls(browser, ".inventory-controls", 768);
+  for (const width of [1440, 768, 320]) {
+    await browser.setViewport(width, 1_000);
+    await browser.evaluate(`document.querySelector('.inventory-more-actions summary').click()`);
+    await browser.evaluate(`document.querySelector('.inventory-more-actions__menu a:last-child').scrollIntoView({ block: 'center' })`);
+    await browser.waitFor(`[...document.querySelectorAll('.inventory-more-actions__menu a')].every(link => {
+      const bounds = link.getBoundingClientRect();
+      return bounds.width > 0 && link.contains(document.elementFromPoint(
+        bounds.left + bounds.width / 2, bounds.top + bounds.height / 2
+      ));
+    })`, `all inventory menu links unobstructed at ${width}px`);
+    await browser.assertNoHorizontalOverflow(`inventory with more actions open at ${width}px`);
+    await browser.evaluate(`document.querySelector('.inventory-more-actions summary').click()`);
+  }
   await browser.setViewport(1440, 1_000);
 
   await browser.setLabeledControl(
