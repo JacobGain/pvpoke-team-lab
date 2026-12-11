@@ -1,7 +1,5 @@
 import { HomeIntroduction, HomeOverview } from "@/app/routes/PublicContent";
 import { useLeague } from "@/features/leagues/leagueStore";
-import { baseLeagueId } from "@/domain/leagues";
-import { LeagueName } from "@/features/leagues/LeagueSelector";
 import {
   ArrowRight,
   Boxes,
@@ -114,11 +112,6 @@ export function HomePage() {
     <main className="dashboard-page">
       <section className="dashboard-hero">
         <div className="dashboard-hero__copy">
-          <div className="dashboard-hero__serial">
-            <span>TL–{league.cup === "mega" ? "M" : ""}{baseLeagueId(league.id) === "master-league" ? "ML" : baseLeagueId(league.id) === "ultra-league" ? "UL" : "GL"} / 001</span>
-            <span><LeagueName open /></span>
-          </div>
-          <p className="eyebrow">Competitive battle workspace</p>
           <HomeIntroduction />
           <div className="page-actions">
             <Link className="primary-link" to="/inventory/new">
@@ -131,12 +124,9 @@ export function HomePage() {
             </Link>
           </div>
         </div>
-        <aside className="dashboard-meta-watch" aria-label="Current meta leaders">
+        <aside className="dashboard-meta-watch" aria-labelledby="dashboard-rankings-title">
           <div className="dashboard-meta-watch__heading">
-            <div>
-              <span>Meta watch</span>
-              <strong>Current leaders</strong>
-            </div>
+            <h2 id="dashboard-rankings-title">Top-ranked Pokémon</h2>
             <Link to="/catalog">
               Rankings
               <ArrowRight aria-hidden="true" size={14} />
@@ -251,10 +241,7 @@ export function HomePage() {
 
       <section className="dashboard-section">
         <div className="section-heading">
-          <div>
-            <p className="eyebrow">Your lab bench</p>
-            <h2>Recently updated</h2>
-          </div>
+          <h2>Recently updated</h2>
           <Link className="text-link" to="/inventory">
             View inventory <ArrowRight size={16} />
           </Link>
@@ -295,7 +282,7 @@ export function HomePage() {
           <div className="dashboard-empty">
             <Boxes size={28} />
             <div>
-              <h3>Your lab bench is clear</h3>
+              <h3>No Pokémon in your inventory yet</h3>
               <p>Add a Pokémon and it will appear here for quick access.</p>
             </div>
             <Link className="secondary-link" to="/inventory/new">

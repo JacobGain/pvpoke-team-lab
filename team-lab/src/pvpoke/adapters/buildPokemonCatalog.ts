@@ -236,7 +236,9 @@ export function buildPokemonCatalog(
     }
   }
 
-  const entries = gameMaster.pokemon.map((pokemon): PokemonCatalogEntry => {
+  // PvPoke uses this variant only for EUIC 2027, outside TeamLab’s six formats.
+  const supportedPokemon = gameMaster.pokemon.filter(pokemon => !pokemon.tags?.includes("duplicateeuic"));
+  const entries = supportedPokemon.map((pokemon): PokemonCatalogEntry => {
     const fastMoves = pokemon.fastMoves.flatMap((moveId) => {
       const move = moveMap.get(moveId);
 

@@ -30,7 +30,7 @@ function exact(id: string, level: number, megaLevel?: 1 | 2 | 3 | 4): ExactSimul
 describe("pinned upstream Mega behavior (independent of TeamLab adapters)", () => {
   it("retains the source identity and per-script hashes", () => {
     const { provenance } = createPinnedEngineHarness();
-    expect(provenance.upstreamCommit).toBe("5d4008db9147b78bfb744ea8e51341347890a0b7");
+    expect(provenance.upstreamCommit).toBe("1f32c43c31d7beb7c88889c9f1bd7504921d6a80");
     expect(provenance.scripts).toHaveLength(9);
     expect(provenance.scripts.every(script => /^[a-f0-9]{64}$/.test(script.sha256))).toBe(true);
     const pinned = manifest.files as Record<string, { sha256: string }>;

@@ -121,7 +121,7 @@ for its mapping and review contract.
 
 ## Updating PvPoke data and engine files
 
-TeamLab 1.5.1 uses Season 29, Daydream Destinations. Runtime assets come from the
+TeamLab 1.5.2 uses Season 29, Daydream Destinations. Runtime assets come from the
 explicit active pin in `src/pvpoke/season.ts`, not automatically from the latest
 fetch or the root `src/` tree. `UPSTREAM_COMPARISON_COMMIT` retains the outgoing
 pin for the roster update review.
@@ -137,6 +137,7 @@ reproduces the current bundle; it does not adopt new upstream commits.
 Open **Inventory → More actions → Review roster updates**, **Saved teams →
 Review roster updates**, or the dashboard reminder. `/updates` shows published
 ranking/move changes and invalid references for the selected open/Mega format.
+The comparison panel lists the two snapshot dates and the active format.
 Team analysis records both the data date and upstream revision; successful
 reruns clear freshness flags only if the team and its members are unchanged.
 Dismissal hides a reminder for one update/format without hiding repair issues.
@@ -172,7 +173,7 @@ the performance budget.
 ## Documentation
 
 - [Release notes archive and release workflow](docs/RELEASES.md)
-- [1.5.1 release notes](docs/RELEASE-1.5.1.md)
+- [1.5.2 release notes](docs/RELEASE-1.5.2.md)
 - [1.4.1 release notes](docs/RELEASE-1.4.1.md)
 - [Super Mega contracts and validation](docs/implementation/phase-11-super-mega/README.md)
 - [Tracked upstream calculation concerns](docs/UPSTREAM-CONCERNS.md)

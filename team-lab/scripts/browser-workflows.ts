@@ -1239,7 +1239,7 @@ async function assertBuildTarget(
   invariant(
     productionState.dataHealthIndicators === 0 &&
       productionState.diagnosticsLinks === 0 &&
-      productionState.favicon.endsWith("/favicon-48x48.png?v=1.5.1") &&
+      productionState.favicon.endsWith("/favicon-48x48.png?v=1.5.2") &&
       productionState.visibleVersions.includes(`v${release.appVersion ?? ""}`),
     `Production exposed diagnostics navigation: ${JSON.stringify(productionState)}.`,
   );
@@ -1824,6 +1824,7 @@ async function runCriticalWorkflows(
     mobileMetaWatch.overflowY === "visible" && mobileMetaWatch.visibleRows === 3,
     `The mobile meta watch should show three leaders without trapping page scrolling: ${JSON.stringify(mobileMetaWatch)}.`,
   );
+  await browser.assertNoHorizontalOverflow("mobile dashboard");
   await browser.setViewport(1440, 1_000);
   const rankingsInDesktopNavigation = await browser.evaluate<boolean>(
     `[...document.querySelectorAll(".app-nav--rail a")].some(
@@ -2157,6 +2158,19 @@ async function runCriticalWorkflows(
   );
   await assertStickyControls(browser, ".inventory-controls", 1440);
   await assertStickyControls(browser, ".inventory-controls", 768);
+  for (const width of [1440, 768, 320]) {
+    await browser.setViewport(width, 1_000);
+    await browser.evaluate(`document.querySelector('.inventory-more-actions summary').click()`);
+    await browser.evaluate(`document.querySelector('.inventory-more-actions__menu a:last-child').scrollIntoView({ block: 'center' })`);
+    await browser.waitFor(`[...document.querySelectorAll('.inventory-more-actions__menu a')].every(link => {
+      const bounds = link.getBoundingClientRect();
+      return bounds.width > 0 && link.contains(document.elementFromPoint(
+        bounds.left + bounds.width / 2, bounds.top + bounds.height / 2
+      ));
+    })`, `all inventory menu links unobstructed at ${width}px`);
+    await browser.assertNoHorizontalOverflow(`inventory with more actions open at ${width}px`);
+    await browser.evaluate(`document.querySelector('.inventory-more-actions summary').click()`);
+  }
   await browser.setViewport(1440, 1_000);
 
   await browser.setLabeledControl(
@@ -2174,6 +2188,10 @@ async function runCriticalWorkflows(
     1440,
     800,
     ".inventory-card",
+  );
+  await browser.setLabeledControl("Search species or notes", "no matching Pokémon", "input");
+  await browser.waitFor(`document.querySelector(".empty-state__description")?.textContent?.includes("All owned Pokémon")`,
+    "inventory empty results explain how to include all leagues",
   );
   await browser.setLabeledControl(
     "Search species or notes",
@@ -3127,14 +3145,14 @@ async function runRosterUpdateWorkflow(browser: BrowserWorkflow, visual: VisualR
       const inventoryRequest = transaction.objectStore('inventory').getAll();
       inventoryRequest.onsuccess = () => {
         const record = inventoryRequest.result.find(item => item.speciesId === 'whiscash');
-        record.sourceDataVersion = '2026-12-02 00:20:53';
+        record.sourceDataVersion = '2026-12-06 22:41:58';
         transaction.objectStore('inventory').put(record);
         result = { recordId: record.inventoryId, moves: JSON.stringify(record.currentBuild.moveset) };
       };
       const teamRequest = transaction.objectStore('savedTeams').getAll();
       teamRequest.onsuccess = () => {
         const team = teamRequest.result.find(item => item.name === 'Update Review Team');
-        team.lastAnalyzedDataVersion = '2026-12-02 00:20:53';
+        team.lastAnalyzedDataVersion = '2026-12-06 22:41:58';
         transaction.objectStore('savedTeams').put(team);
         result = { ...result, teamId: team.teamId };
       };
@@ -3146,7 +3164,7 @@ async function runRosterUpdateWorkflow(browser: BrowserWorkflow, visual: VisualR
   await browser.waitFor(`document.querySelector('.roster-update-notice a')?.textContent === 'Review roster updates'`, "roster update reminder");
   await browser.navigate("/updates", "What changed for my roster?");
   await browser.waitFor(`[...document.querySelectorAll('.roster-review-card h3')].some(h => h.textContent === 'Update Review Team')`, "stale team in roster review");
-  invariant(await browser.evaluate(`document.querySelector('.roster-review-summary')?.textContent?.includes('2026-12-02') && document.querySelector('.roster-review-summary')?.textContent?.includes('2026-12-06')`), "The comparison scope dates are missing.");
+  invariant(await browser.evaluate(`document.querySelector('.roster-review-summary')?.textContent?.includes('2026-12-06') && document.querySelector('.roster-review-summary')?.textContent?.includes('2026-12-09')`), "The comparison scope dates are missing.");
   await visual.capture(browser, "roster-updates-desktop", 1440, 1000);
   await browser.setViewport(320, 900);
   await browser.assertNoHorizontalOverflow("roster update review");
@@ -3171,7 +3189,7 @@ async function runRosterUpdateWorkflow(browser: BrowserWorkflow, visual: VisualR
       transaction.onerror = () => { database.close(); reject(transaction.error); };
     };
   })`);
-  invariant(Boolean(analysisStamp.dataVersion && analysisStamp.dataVersion !== '2026-12-02 00:20:53' && analysisStamp.upstreamCommit), `Analysis freshness was not persisted: ${JSON.stringify(analysisStamp)}; page: ${await browser.evaluate<string>(`document.querySelector('.analysis-notice')?.textContent ?? ''`)}`);
+  invariant(Boolean(analysisStamp.dataVersion && analysisStamp.dataVersion !== '2026-12-06 22:41:58' && analysisStamp.upstreamCommit), `Analysis freshness was not persisted: ${JSON.stringify(analysisStamp)}; page: ${await browser.evaluate<string>(`document.querySelector('.analysis-notice')?.textContent ?? ''`)}`);
   await browser.navigate("/updates", "What changed for my roster?");
   await browser.waitFor(`document.querySelector('.roster-review-summary') && ![...document.querySelectorAll('.roster-review-card h3')].some(h => h.textContent === 'Update Review Team')`, "persisted team analysis freshness");
   await browser.clickButton("Dismiss this update reminder");
@@ -3376,7 +3394,7 @@ async function runReleaseNotesWorkflow(browser: BrowserWorkflow, visual: VisualR
     ...document.querySelectorAll(".release-note__heading h2")
   ].map((heading) => heading.textContent?.trim() ?? "")`);
   invariant(
-    releaseHeadings[0] === "Release v1.5.1" &&
+    releaseHeadings[0] === "Release v1.5.2" &&
       releaseHeadings.at(-1) === "Release v0.0.1" &&
       releaseHeadings.indexOf("Release v0.0.10") <
         releaseHeadings.indexOf("Release v0.0.9"),

@@ -4822,6 +4822,11 @@ export const pokemonSpriteManifest: Readonly<
     "pokeApiId": 317,
     "match": "exact"
   },
+  "swalotm": {
+    "path": "/assets/pokemon/317.webp",
+    "pokeApiId": 317,
+    "match": "base-fallback"
+  },
   "swampert": {
     "path": "/assets/pokemon/260.webp",
     "pokeApiId": 260,

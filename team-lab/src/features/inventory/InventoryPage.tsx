@@ -149,32 +149,17 @@ export function InventoryPage() {
           <div className="catalog-summary">
             <strong>{inventoryResult.data?.length ?? 0}</strong>
             <span>Pokémon in inventory</span>
-            <small>Exact builds and future plans</small>
             <small>
               Stored only in this browser until its site data is cleared.
             </small>
           </div>
-        }
-        description={
-          <p>
-            Maintain exact current builds and future plans using the latest
-            validated PvPoke catalog.
-          </p>
         }
         eyebrow={`${league.title} roster`}
         title="Your inventory"
       />
 
       <section className="inventory-controls" aria-label="Inventory filters">
-        <label className="inventory-filter__eligibility">
-          <span>League eligibility</span>
-          <select value={leagueFilter} onChange={(event) => setLeagueFilter(event.target.value as "preferred" | "eligible" | "all")}>
-            <option value="preferred">Best fit for {league.shortTitle}</option>
-            <option value="eligible">Eligible for {league.shortTitle}</option>
-            <option value="all">All owned Pokémon</option>
-          </select>
-        </label>
-        <label className="inventory-filter__search">
+        <label>
           <span>Search species or notes</span>
           <input
             type="search"
@@ -185,7 +170,15 @@ export function InventoryPage() {
             placeholder="Azumarill or tournament"
           />
         </label>
-        <label className="inventory-filter__status">
+        <label>
+          <span>League eligibility</span>
+          <select value={leagueFilter} onChange={(event) => setLeagueFilter(event.target.value as "preferred" | "eligible" | "all")}>
+            <option value="preferred">Best fit for {league.shortTitle}</option>
+            <option value="eligible">Eligible for {league.shortTitle}</option>
+            <option value="all">All owned Pokémon</option>
+          </select>
+        </label>
+        <label>
           <span>Build status</span>
           <select
             value={status}
@@ -202,7 +195,7 @@ export function InventoryPage() {
             <option value="planned">Planned</option>
           </select>
         </label>
-        <label className="inventory-filter__sort">
+        <label>
           <span>Sort</span>
           <select
             value={sort}
@@ -448,13 +441,13 @@ export function InventoryPage() {
             <p>
               {inventoryResult.data?.length === 0
                 ? "Record an exact build to unlock analysis, teams, and personalized recommendations."
-                : "Try changing your search, build status, or favorites filter."}
+                : "Set League eligibility to All owned Pokémon to include builds from every league. You can also clear your search, set Build status to All builds, or turn off Favorites only and Assumed IVs only."}
             </p>
           }
           eyebrow={
             inventoryResult.data?.length === 0
               ? "Start your roster"
-              : "No matches"
+              : undefined
           }
           icon={
             inventoryResult.data?.length === 0 ? (

@@ -1,7 +1,7 @@
 {
   "fixtureVersion": 1,
   "provenance": {
-    "upstreamCommit": "5d4008db9147b78bfb744ea8e51341347890a0b7",
+    "upstreamCommit": "1f32c43c31d7beb7c88889c9f1bd7504921d6a80",
     "scripts": [
       {
         "path": "js/battle/DamageCalculator.js",
@@ -29,7 +29,7 @@
       },
       {
         "path": "js/GameMaster.js",
-        "sha256": "e7b1292cdf7ae234a284ce5770802bae3de0bd6d888cf131440e62067b90a4b0"
+        "sha256": "b78d83d8ffa8db2a51f17c98dbe0205c0b41a140dd45ad7e340acd2091e7c70c"
       },
       {
         "path": "js/pokemon/Pokemon.js",
@@ -40,7 +40,7 @@
         "sha256": "e5e7b41014a1db8e46bebd0ab52f406670904f6d0c5495a11229dfed99eac42e"
       }
     ],
-    "gameMasterSha256": "51e2fdfa03995046f45c33211d418d24e37f9f971514cf01ce229c5592b1a776"
+    "gameMasterSha256": "72df6221a7f40a9335965ea28e9d86804ad291ab06201ce8c0279284384dddcc"
   },
   "fixtures": [
     {
@@ -98,7 +98,7 @@
             "shields": 1
           }
         ],
-        "dataVersion": "2026-12-06 22:41:58"
+        "dataVersion": "2026-12-09 22:25:38"
       },
       "expected": {
         "winner": 1,
@@ -183,7 +183,7 @@
             "shields": 1
           }
         ],
-        "dataVersion": "2026-12-06 22:41:58"
+        "dataVersion": "2026-12-09 22:25:38"
       },
       "expected": {
         "winner": 1,
@@ -268,7 +268,7 @@
             "shields": 1
           }
         ],
-        "dataVersion": "2026-12-06 22:41:58"
+        "dataVersion": "2026-12-09 22:25:38"
       },
       "expected": {
         "winner": 1,
@@ -353,7 +353,7 @@
             "shields": 1
           }
         ],
-        "dataVersion": "2026-12-06 22:41:58"
+        "dataVersion": "2026-12-09 22:25:38"
       },
       "expected": {
         "winner": 1,
@@ -438,7 +438,7 @@
             "shields": 1
           }
         ],
-        "dataVersion": "2026-12-06 22:41:58"
+        "dataVersion": "2026-12-09 22:25:38"
       },
       "expected": {
         "winner": 1,
@@ -523,7 +523,7 @@
             "shields": 1
           }
         ],
-        "dataVersion": "2026-12-06 22:41:58"
+        "dataVersion": "2026-12-09 22:25:38"
       },
       "expected": {
         "winner": 1,
@@ -608,7 +608,7 @@
             "shields": 1
           }
         ],
-        "dataVersion": "2026-12-06 22:41:58"
+        "dataVersion": "2026-12-09 22:25:38"
       },
       "expected": {
         "winner": 1,
@@ -693,7 +693,7 @@
             "shields": 1
           }
         ],
-        "dataVersion": "2026-12-06 22:41:58"
+        "dataVersion": "2026-12-09 22:25:38"
       },
       "expected": {
         "winner": 1,
@@ -778,7 +778,7 @@
             "shields": 1
           }
         ],
-        "dataVersion": "2026-12-06 22:41:58"
+        "dataVersion": "2026-12-09 22:25:38"
       },
       "expected": {
         "winner": 0,
@@ -863,7 +863,7 @@
             "shields": 1
           }
         ],
-        "dataVersion": "2026-12-06 22:41:58"
+        "dataVersion": "2026-12-09 22:25:38"
       },
       "expected": {
         "winner": 0,
@@ -948,7 +948,7 @@
             "shields": 1
           }
         ],
-        "dataVersion": "2026-12-06 22:41:58"
+        "dataVersion": "2026-12-09 22:25:38"
       },
       "expected": {
         "winner": 0,
@@ -1033,7 +1033,7 @@
             "shields": 1
           }
         ],
-        "dataVersion": "2026-12-06 22:41:58"
+        "dataVersion": "2026-12-09 22:25:38"
       },
       "expected": {
         "winner": 0,
@@ -1118,7 +1118,7 @@
             "shields": 1
           }
         ],
-        "dataVersion": "2026-12-06 22:41:58"
+        "dataVersion": "2026-12-09 22:25:38"
       },
       "expected": {
         "winner": 0,
@@ -1203,7 +1203,7 @@
             "shields": 1
           }
         ],
-        "dataVersion": "2026-12-06 22:41:58"
+        "dataVersion": "2026-12-09 22:25:38"
       },
       "expected": {
         "winner": 0,
@@ -1288,7 +1288,7 @@
             "shields": 1
           }
         ],
-        "dataVersion": "2026-12-06 22:41:58"
+        "dataVersion": "2026-12-09 22:25:38"
       },
       "expected": {
         "winner": 0,
@@ -1373,7 +1373,7 @@
             "shields": 1
           }
         ],
-        "dataVersion": "2026-12-06 22:41:58"
+        "dataVersion": "2026-12-09 22:25:38"
       },
       "expected": {
         "winner": 0,
@@ -1458,7 +1458,7 @@
             "shields": 1
           }
         ],
-        "dataVersion": "2026-12-06 22:41:58"
+        "dataVersion": "2026-12-09 22:25:38"
       },
       "expected": {
         "winner": 0,
@@ -1543,7 +1543,7 @@
             "shields": 1
           }
         ],
-        "dataVersion": "2026-12-06 22:41:58"
+        "dataVersion": "2026-12-09 22:25:38"
       },
       "expected": {
         "winner": 0,
@@ -1628,7 +1628,7 @@
             "shields": 1
           }
         ],
-        "dataVersion": "2026-12-06 22:41:58"
+        "dataVersion": "2026-12-09 22:25:38"
       },
       "expected": {
         "winner": 0,
@@ -1713,7 +1713,7 @@
             "shields": 1
           }
         ],
-        "dataVersion": "2026-12-06 22:41:58"
+        "dataVersion": "2026-12-09 22:25:38"
       },
       "expected": {
         "winner": 0,
@@ -1797,7 +1797,7 @@
             "shields": 1
           }
         ],
-        "dataVersion": "2026-12-06 22:41:58"
+        "dataVersion": "2026-12-09 22:25:38"
       },
       "expected": {
         "winner": 0,
@@ -1881,7 +1881,7 @@
             "shields": 1
           }
         ],
-        "dataVersion": "2026-12-06 22:41:58"
+        "dataVersion": "2026-12-09 22:25:38"
       },
       "expected": {
         "winner": 0,
@@ -1965,7 +1965,7 @@
             "shields": 1
           }
         ],
-        "dataVersion": "2026-12-06 22:41:58"
+        "dataVersion": "2026-12-09 22:25:38"
       },
       "expected": {
         "winner": 0,
@@ -2049,7 +2049,7 @@
             "shields": 1
           }
         ],
-        "dataVersion": "2026-12-06 22:41:58"
+        "dataVersion": "2026-12-09 22:25:38"
       },
       "expected": {
         "winner": 0,
@@ -2134,7 +2134,7 @@
             "shields": 1
           }
         ],
-        "dataVersion": "2026-12-06 22:41:58"
+        "dataVersion": "2026-12-09 22:25:38"
       },
       "expected": {
         "winner": 0,
@@ -2219,7 +2219,7 @@
             "shields": 1
           }
         ],
-        "dataVersion": "2026-12-06 22:41:58"
+        "dataVersion": "2026-12-09 22:25:38"
       },
       "expected": {
         "winner": 0,
@@ -2304,7 +2304,7 @@
             "shields": 1
           }
         ],
-        "dataVersion": "2026-12-06 22:41:58"
+        "dataVersion": "2026-12-09 22:25:38"
       },
       "expected": {
         "winner": 0,
@@ -2389,7 +2389,7 @@
             "shields": 1
           }
         ],
-        "dataVersion": "2026-12-06 22:41:58"
+        "dataVersion": "2026-12-09 22:25:38"
       },
       "expected": {
         "winner": 0,
@@ -2474,7 +2474,7 @@
             "shields": 1
           }
         ],
-        "dataVersion": "2026-12-06 22:41:58"
+        "dataVersion": "2026-12-09 22:25:38"
       },
       "expected": {
         "winner": 0,
@@ -2559,7 +2559,7 @@
             "shields": 1
           }
         ],
-        "dataVersion": "2026-12-06 22:41:58"
+        "dataVersion": "2026-12-09 22:25:38"
       },
       "expected": {
         "winner": 0,
@@ -2644,7 +2644,7 @@
             "shields": 1
           }
         ],
-        "dataVersion": "2026-12-06 22:41:58"
+        "dataVersion": "2026-12-09 22:25:38"
       },
       "expected": {
         "winner": 0,
@@ -2729,7 +2729,7 @@
             "shields": 1
           }
         ],
-        "dataVersion": "2026-12-06 22:41:58"
+        "dataVersion": "2026-12-09 22:25:38"
       },
       "expected": {
         "winner": 0,
@@ -2814,7 +2814,7 @@
             "shields": 1
           }
         ],
-        "dataVersion": "2026-12-06 22:41:58"
+        "dataVersion": "2026-12-09 22:25:38"
       },
       "expected": {
         "winner": 0,
@@ -2899,7 +2899,7 @@
             "shields": 1
           }
         ],
-        "dataVersion": "2026-12-06 22:41:58"
+        "dataVersion": "2026-12-09 22:25:38"
       },
       "expected": {
         "winner": 0,
@@ -2984,7 +2984,7 @@
             "shields": 1
           }
         ],
-        "dataVersion": "2026-12-06 22:41:58"
+        "dataVersion": "2026-12-09 22:25:38"
       },
       "expected": {
         "winner": 0,
@@ -3069,7 +3069,7 @@
             "shields": 1
           }
         ],
-        "dataVersion": "2026-12-06 22:41:58"
+        "dataVersion": "2026-12-09 22:25:38"
       },
       "expected": {
         "winner": 0,

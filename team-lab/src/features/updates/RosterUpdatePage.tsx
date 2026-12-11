@@ -13,7 +13,7 @@ export function RosterUpdatePage() {
   const result = useRosterReview();
   const [showMinor, setShowMinor] = useState(false);
   const { reviewed, markReviewed } = useReviewReminderStore();
-  const heading = <PageHeader title="What changed for my roster?" eyebrow={`${league.title} · Data update review`}
+  const heading = <PageHeader title="What changed for my roster?"
     back={{ to: "/inventory", label: "Inventory" }}
     description={<p>Review published ranking and move changes alongside your exact owned builds.</p>} />;
 

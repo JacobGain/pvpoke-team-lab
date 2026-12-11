@@ -8,6 +8,8 @@ import master from "../../public/vendor/pvpoke/data/rankings/all/overall/ranking
 import { ACTIVE_SEASON } from "./season";
 import { UPSTREAM_COMPARISON_COMMIT } from "./season";
 import updateReview from "../../public/vendor/pvpoke/data/update-review.json";
+import { buildPokemonCatalog } from "./adapters/buildPokemonCatalog";
+import { gameMasterSchema, rankingCollectionSchema } from "./types/schemas";
 import { updateReviewSchema } from "./types/updateReview";
 
 describe("active Season 29 bundle", () => {
@@ -20,7 +22,7 @@ describe("active Season 29 bundle", () => {
   });
   it("identifies the pinned Daydream Destinations revision", () => {
     expect(manifest.season).toEqual(ACTIVE_SEASON);
-    expect(gameMaster.timestamp).toBe("2026-12-06 22:41:58");
+    expect(gameMaster.timestamp).toBe("2026-12-09 22:25:38");
     expect(manifest.dataVersion).toBe(gameMaster.timestamp);
   });
 
@@ -93,15 +95,26 @@ describe("active Season 29 bundle", () => {
     });
   });
 
-  it("includes Super Mega Slowbro and its extra attack in the roster comparison", () => {
+  it("includes Super Mega Slowbro and its extra attack", () => {
     const slowbro = gameMaster.pokemon.find((entry) => entry.speciesId === "slowbro_mega");
     expect(slowbro?.tags).toContain("supermega");
     expect(slowbro?.extraChargedMoves).toEqual(["CHILLING_WATER_PLUS"]);
     expect(megaGreat.find((entry) => entry.speciesId === "slowbro_mega")?.moveset).toContain("CHILLING_WATER_PLUS");
-    expect(updateReview.species.slowbro_mega.details).toContain("Extra charged attack added: Chilling Water+.");
-    expect(updateReview.species.slowbro_mega).toMatchObject({
-      rankings: { "mega-great-league": { before: 542, after: 266 } },
+  });
+
+  it("records Whiscash's ranking changes in both Great League formats", () => {
+    expect(updateReview.species.whiscash).toMatchObject({
+      rankings: {
+        "great-league": { before: 479, after: 461 },
+        "mega-great-league": { before: 500, after: 483 },
+      },
     });
+  });
+
+  it("preserves the EUIC Swalot variant in the bundle and exposes canonical Swalot in TeamLab", () => {
+    expect(gameMaster.pokemon.find(entry => entry.speciesId === "swalotm")?.tags).toContain("duplicateeuic");
+    const catalog = buildPokemonCatalog(gameMasterSchema.parse(gameMaster), rankingCollectionSchema.parse(great), []);
+    expect(catalog.entries.filter(entry => entry.speciesName === "Swalot").map(entry => entry.speciesId)).toEqual(["swalot"]);
   });
 
   it("ships the matching rankings for every supported league", () => {
