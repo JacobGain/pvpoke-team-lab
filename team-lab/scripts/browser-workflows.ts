@@ -1824,6 +1824,7 @@ async function runCriticalWorkflows(
     mobileMetaWatch.overflowY === "visible" && mobileMetaWatch.visibleRows === 3,
     `The mobile meta watch should show three leaders without trapping page scrolling: ${JSON.stringify(mobileMetaWatch)}.`,
   );
+  await browser.assertNoHorizontalOverflow("mobile dashboard");
   await browser.setViewport(1440, 1_000);
   const rankingsInDesktopNavigation = await browser.evaluate<boolean>(
     `[...document.querySelectorAll(".app-nav--rail a")].some(

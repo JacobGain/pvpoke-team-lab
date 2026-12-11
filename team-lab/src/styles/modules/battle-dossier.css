@@ -802,21 +802,6 @@ h3 {
   transform: rotate(45deg);
 }
 
-.dashboard-hero__serial {
-  display: flex;
-  max-width: 43rem;
-  justify-content: space-between;
-  margin-bottom: 2.2rem;
-  padding-bottom: 0.65rem;
-  border-bottom: 1px solid rgb(255 255 255 / 17%);
-  color: #8ea4aa;
-  font-family: var(--font-display);
-  font-size: 0.68rem;
-  font-weight: 700;
-  letter-spacing: 0.15em;
-  text-transform: uppercase;
-}
-
 .dashboard-hero .eyebrow {
   color: var(--dossier-lime);
 }
@@ -1946,10 +1931,6 @@ h3 {
     line-height: 1;
   }
 
-  .dashboard-hero__serial {
-    margin-bottom: 1.3rem;
-  }
-
   .dashboard-hero__copy > p:not(.eyebrow) {
     margin: 1rem 0;
     font-size: 0.9rem;
@@ -2084,10 +2065,6 @@ h3 {
 }
 
 @media (max-width: 420px) {
-  .dashboard-hero__serial span:last-child {
-    display: none;
-  }
-
   .dashboard-meta-watch li {
     grid-template-columns: 1.8rem auto minmax(0, 1fr);
     gap: 0.55rem;
