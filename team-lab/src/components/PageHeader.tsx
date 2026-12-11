@@ -9,7 +9,7 @@ export function PageHeader({
   back,
   aside,
 }: {
-  readonly eyebrow: string;
+  readonly eyebrow?: string;
   readonly title: ReactNode;
   readonly description?: ReactNode;
   readonly actions?: ReactNode;
@@ -24,7 +24,7 @@ export function PageHeader({
             ← {back.label}
           </Link>
         ) : null}
-        <p className="eyebrow">{eyebrow}</p>
+        {eyebrow ? <p className="eyebrow">{eyebrow}</p> : null}
         <h1>{title}</h1>
         {description ? (
           <div className="page-header__description">{description}</div>

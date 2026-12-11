@@ -2189,6 +2189,10 @@ async function runCriticalWorkflows(
     800,
     ".inventory-card",
   );
+  await browser.setLabeledControl("Search species or notes", "no matching Pokémon", "input");
+  await browser.waitFor(`document.querySelector(".empty-state__description")?.textContent?.includes("All owned Pokémon")`,
+    "inventory empty results explain how to include all leagues",
+  );
   await browser.setLabeledControl(
     "Search species or notes",
     "",

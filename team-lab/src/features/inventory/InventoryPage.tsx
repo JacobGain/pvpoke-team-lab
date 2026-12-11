@@ -149,17 +149,10 @@ export function InventoryPage() {
           <div className="catalog-summary">
             <strong>{inventoryResult.data?.length ?? 0}</strong>
             <span>Pokémon in inventory</span>
-            <small>Exact builds and future plans</small>
             <small>
               Stored only in this browser until its site data is cleared.
             </small>
           </div>
-        }
-        description={
-          <p>
-            Maintain exact current builds and future plans using the latest
-            validated PvPoke catalog.
-          </p>
         }
         eyebrow={`${league.title} roster`}
         title="Your inventory"
@@ -448,13 +441,13 @@ export function InventoryPage() {
             <p>
               {inventoryResult.data?.length === 0
                 ? "Record an exact build to unlock analysis, teams, and personalized recommendations."
-                : "Try changing your search, build status, or favorites filter."}
+                : "Set League eligibility to All owned Pokémon to include builds from every league. You can also clear your search, set Build status to All builds, or turn off Favorites only and Assumed IVs only."}
             </p>
           }
           eyebrow={
             inventoryResult.data?.length === 0
               ? "Start your roster"
-              : "No matches"
+              : undefined
           }
           icon={
             inventoryResult.data?.length === 0 ? (
