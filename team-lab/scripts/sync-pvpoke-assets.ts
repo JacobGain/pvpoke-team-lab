@@ -177,7 +177,7 @@ async function main(): Promise<void> {
       return {
         rank: index + 1,
         speciesId: ranking.speciesId,
-        speciesName: ranking.speciesName,
+        speciesName: pokemon.speciesName,
         types: pokemon.types,
         recommendedMoveIds: ranking.moveset.filter((moveId) => moveId !== "none"),
       };
