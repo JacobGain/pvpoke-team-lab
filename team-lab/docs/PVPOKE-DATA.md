@@ -1,5 +1,15 @@
 # PvPoke Asset Maintenance
 
+## TeamLab 1.5.2 refresh
+
+The December 9 snapshot updates Open and Mega Great League rankings and the
+Open Great League meta group. The full Game Master includes EUIC 2027 and
+Paw Cup definitions, and the bundled GameMaster module scopes the duplicate
+Swalot entry to EUIC. TeamLab’s six-format catalog exposes canonical Swalot.
+Artwork sync added one base-art mapping for the upstream variant using the
+existing Swalot image. The roster comparison covers December 6 through
+December 9.
+
 ## TeamLab 1.5.1 refresh
 
 The December 6 snapshot gives Mega Slowbro the Super Mega tag and Chilling
@@ -81,9 +91,9 @@ three supported open leagues and their Mega variants.
 
 The active season is **Season 29 — Daydream Destinations**. `src/pvpoke/season.ts`
 sets the active branch to `master` and the reviewed source revision to
-`5d4008db9147b78bfb744ea8e51341347890a0b7` (Game Master dated December 6, 2026).
+`1f32c43c31d7beb7c88889c9f1bd7504921d6a80` (Game Master dated December 9, 2026).
 `UPSTREAM_COMPARISON_COMMIT` is the outgoing revision,
-`a977965d47354ab67c060e4c5941a56e5d13c4f6` (December 2, 2026).
+`5d4008db9147b78bfb744ea8e51341347890a0b7` (December 6, 2026).
 
 These pins have different jobs: the active revision supplies runtime assets;
 the outgoing revision supplies the baseline for roster update comparisons.
