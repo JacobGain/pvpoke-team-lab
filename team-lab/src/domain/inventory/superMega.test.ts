@@ -58,7 +58,7 @@ describe("Super Mega build contracts", () => {
     const build = createMetaDefaultBuild(greatCatalog.entries.find(entry => entry.speciesId === sableye.speciesId)!)!;
     expect(build).toMatchObject({ megaLevel: 4, level: 29, extraChargedMoveId: "NIGHT_SHADE_PLUS" });
     expect(build.chargedMoveIds).toHaveLength(2);
-    expect(greatCatalog.entries.find(entry => entry.speciesId === sableye.speciesId)?.ranking?.moveUsage?.extraChargedMoves).toContainEqual({ moveId: "NIGHT_SHADE_PLUS", uses: 31481 });
+    expect(greatCatalog.entries.find(entry => entry.speciesId === sableye.speciesId)?.ranking?.moveUsage?.extraChargedMoves).toContainEqual({ moveId: "NIGHT_SHADE_PLUS", uses: 31116 });
     expect(sableye.chargedMoves.some(move => move.id === build.extraChargedMoveId)).toBe(false);
     expect(sableye.extraChargedMoves?.[0]?.isMegaMove).toBe(true);
     expect(createMetaDefaultBuild(sableye)).toMatchObject({ level: 50, megaLevel: 4, extraChargedMoveId: "NIGHT_SHADE_PLUS" });

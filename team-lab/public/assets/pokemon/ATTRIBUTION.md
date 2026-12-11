@@ -9,7 +9,7 @@ Generated from PokeAPI/sprites revision `8dfa3d97e953caaafaafd4963eff7621811af08
 - PokeMiners states that its mined image contents remain property of The Pokémon Company and Niantic.
 - Pokémon and Pokémon character names are trademarks of Nintendo.
 
-Manifest SHA-256: `b6d8850649337d0530365813631218cb6180961e4e4afd1e450ce46d0530e544`
+Manifest SHA-256: `a24add448719a678e5ed9b5afe98f2b6334c7adabb2636e20f98ffae0e780b8e`
 
 ## Intentional base-art fallbacks
 
@@ -25,3 +25,4 @@ artwork while retaining their exact TeamLab label.
 - pikachu_pop_star (Pikachu (Pop Star)) -> National Dex 25
 - pikachu_rock_star (Pikachu (Rock Star)) -> National Dex 25
 - pikachu_shaymin (Pikachu (Shaymin Scarf)) -> National Dex 25
+- swalotm (Swalot) -> National Dex 317
