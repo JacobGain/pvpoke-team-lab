@@ -137,6 +137,7 @@ reproduces the current bundle; it does not adopt new upstream commits.
 Open **Inventory → More actions → Review roster updates**, **Saved teams →
 Review roster updates**, or the dashboard reminder. `/updates` shows published
 ranking/move changes and invalid references for the selected open/Mega format.
+The comparison panel lists the two snapshot dates and the active format.
 Team analysis records both the data date and upstream revision; successful
 reruns clear freshness flags only if the team and its members are unchanged.
 Dismissal hides a reminder for one update/format without hiding repair issues.

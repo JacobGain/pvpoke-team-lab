@@ -10,15 +10,18 @@ mode or season selector.
 
 Use **Active league** in the desktop sidebar or the mobile navigation menu to
 switch between Great League (1500 CP), Ultra League (2500 CP), and Master League
-(no CP limit). Check **Mega** to use the corresponding Mega league. The selection is remembered on this browser. Switching returns to the dashboard; save any
-form edits first.
+(no CP limit). Check **Mega League** to use the corresponding Mega format.
+TeamLab remembers the selection in your browser. Switching returns to the
+dashboard, so save any form edits first.
 
 Rankings, default IVs, build analysis, teams, recommendations, and simulation
 opponents follow the selected league. Owned inventory is shared across all
 leagues; saved teams remain specific to the selected league. The inventory
 defaults to builds best suited to that league. Change **League eligibility** to
-show every eligible build or all owned Pokémon. Older records remain available
-across leagues whenever their CP is legal.
+**Eligible for [league]** to show every eligible build, or to **All owned Pokémon**
+to browse your full inventory. If nothing matches, clear your search, set
+**Build status** to **All builds**, and turn off **Favorites only** and
+**Assumed IVs only**.
 Master League defaults use 15/15/15 IVs at level 50 (or a lower species cap),
 including Super Mega builds. Planned builds maximize
 level with the entered IVs and selected Mega level. Existing support for exact
@@ -146,21 +149,19 @@ download a JSON backup
 
 ## Navigate TeamLab
 
-On desktop, the top navigation keeps **Dashboard**, **Inventory**,
-**Rankings**, **Teams**, and **Recommend** available throughout the
-application. **Backups & reset** is available in the utility menu.
+On desktop, the sidebar provides **Dashboard**, **Inventory**, **Teams**,
+**Rankings**, **Battle**, **Recommend**, and **Backups & reset**.
 
-On a phone, the same four primary destinations remain in the bottom navigation.
-Choose **More** for Rankings and **Backups & reset**.
+On a phone, the bottom navigation provides **Home**, **Inventory**, **Teams**,
+and **Find**. Choose **More** for **Rankings**, **Battle**, and **Backups & reset**.
 
 Public production builds show the data indicator as status only and do not
 contain engine diagnostics. Local development and the protected maintainer
 build make the indicator and **Engine diagnostics** destination available.
 
-The Dashboard suggests one next action from your current inventory and team
-data. It does
-not lock the rest of the application; use global navigation whenever you want
-to move to a different workflow.
+The dashboard suggests a next action based on your inventory and teams.
+**Top-ranked Pokémon** shows the leaders for the active format, and its
+**Rankings** link opens the full list.
 
 ## Explore the catalog
 
@@ -632,9 +633,9 @@ The review compares two published PvPoke snapshots for the selected league:
 
 Switch the league or Mega setting to review another format. The roster scope
 includes builds best suited to that league and every member of its saved teams.
-The comparison dates are shown explicitly: it cannot reconstruct every change
-since a much older inventory record was created. Saved IVs and moves are never
-automatically changed by this review.
+The comparison panel shows the snapshot dates and the active league. Older
+inventory records may have changes outside that date range. Saved IVs and moves
+are never automatically changed by this review.
 
 Use **Repair build** or **Repair team** to correct invalid references. Use
 **Review and run team analysis**, choose your targets and shield settings, then
