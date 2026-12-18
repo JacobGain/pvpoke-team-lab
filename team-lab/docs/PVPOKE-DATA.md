@@ -1,5 +1,13 @@
 # PvPoke Asset Maintenance
 
+## TeamLab 1.5.3 refresh
+
+The December 13 snapshot moves 119 Pokémon in the Mega Master League rankings
+and changes two recommended movesets. It restores Holiday Cup in the full Game
+Master. The bundled GameMaster module adds species ID prefix matching to
+PvPoke's search filter. The roster comparison covers December 9 through
+December 13 across TeamLab's six formats.
+
 ## TeamLab 1.5.2 refresh
 
 The December 9 snapshot updates Open and Mega Great League rankings and the
@@ -91,9 +99,9 @@ three supported open leagues and their Mega variants.
 
 The active season is **Season 29 — Daydream Destinations**. `src/pvpoke/season.ts`
 sets the active branch to `master` and the reviewed source revision to
-`1f32c43c31d7beb7c88889c9f1bd7504921d6a80` (Game Master dated December 9, 2026).
+`175bbf4794ca925842c0f65d02f71ffd24e22a1d` (Game Master dated December 13, 2026).
 `UPSTREAM_COMPARISON_COMMIT` is the outgoing revision,
-`5d4008db9147b78bfb744ea8e51341347890a0b7` (December 6, 2026).
+`1f32c43c31d7beb7c88889c9f1bd7504921d6a80` (December 9, 2026).
 
 These pins have different jobs: the active revision supplies runtime assets;
 the outgoing revision supplies the baseline for roster update comparisons.
