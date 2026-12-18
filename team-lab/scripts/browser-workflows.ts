@@ -3145,14 +3145,14 @@ async function runRosterUpdateWorkflow(browser: BrowserWorkflow, visual: VisualR
       const inventoryRequest = transaction.objectStore('inventory').getAll();
       inventoryRequest.onsuccess = () => {
         const record = inventoryRequest.result.find(item => item.speciesId === 'whiscash');
-        record.sourceDataVersion = '2026-12-06 22:41:58';
+        record.sourceDataVersion = '2026-12-09 22:25:38';
         transaction.objectStore('inventory').put(record);
         result = { recordId: record.inventoryId, moves: JSON.stringify(record.currentBuild.moveset) };
       };
       const teamRequest = transaction.objectStore('savedTeams').getAll();
       teamRequest.onsuccess = () => {
         const team = teamRequest.result.find(item => item.name === 'Update Review Team');
-        team.lastAnalyzedDataVersion = '2026-12-06 22:41:58';
+        team.lastAnalyzedDataVersion = '2026-12-09 22:25:38';
         transaction.objectStore('savedTeams').put(team);
         result = { ...result, teamId: team.teamId };
       };
@@ -3164,7 +3164,7 @@ async function runRosterUpdateWorkflow(browser: BrowserWorkflow, visual: VisualR
   await browser.waitFor(`document.querySelector('.roster-update-notice a')?.textContent === 'Review roster updates'`, "roster update reminder");
   await browser.navigate("/updates", "What changed for my roster?");
   await browser.waitFor(`[...document.querySelectorAll('.roster-review-card h3')].some(h => h.textContent === 'Update Review Team')`, "stale team in roster review");
-  invariant(await browser.evaluate(`document.querySelector('.roster-review-summary')?.textContent?.includes('2026-12-06') && document.querySelector('.roster-review-summary')?.textContent?.includes('2026-12-09')`), "The comparison scope dates are missing.");
+  invariant(await browser.evaluate(`document.querySelector('.roster-review-summary')?.textContent?.includes('2026-12-13') && document.querySelector('.roster-review-summary')?.textContent?.includes('2026-12-09')`), "The comparison scope dates are missing.");
   await visual.capture(browser, "roster-updates-desktop", 1440, 1000);
   await browser.setViewport(320, 900);
   await browser.assertNoHorizontalOverflow("roster update review");
@@ -3189,7 +3189,7 @@ async function runRosterUpdateWorkflow(browser: BrowserWorkflow, visual: VisualR
       transaction.onerror = () => { database.close(); reject(transaction.error); };
     };
   })`);
-  invariant(Boolean(analysisStamp.dataVersion && analysisStamp.dataVersion !== '2026-12-06 22:41:58' && analysisStamp.upstreamCommit), `Analysis freshness was not persisted: ${JSON.stringify(analysisStamp)}; page: ${await browser.evaluate<string>(`document.querySelector('.analysis-notice')?.textContent ?? ''`)}`);
+  invariant(Boolean(analysisStamp.dataVersion && analysisStamp.dataVersion !== '2026-12-09 22:25:38' && analysisStamp.upstreamCommit), `Analysis freshness was not persisted: ${JSON.stringify(analysisStamp)}; page: ${await browser.evaluate<string>(`document.querySelector('.analysis-notice')?.textContent ?? ''`)}`);
   await browser.navigate("/updates", "What changed for my roster?");
   await browser.waitFor(`document.querySelector('.roster-review-summary') && ![...document.querySelectorAll('.roster-review-card h3')].some(h => h.textContent === 'Update Review Team')`, "persisted team analysis freshness");
   await browser.clickButton("Dismiss this update reminder");
