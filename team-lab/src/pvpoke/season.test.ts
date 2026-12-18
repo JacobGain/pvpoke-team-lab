@@ -22,7 +22,7 @@ describe("active Season 29 bundle", () => {
   });
   it("identifies the pinned Daydream Destinations revision", () => {
     expect(manifest.season).toEqual(ACTIVE_SEASON);
-    expect(gameMaster.timestamp).toBe("2026-12-09 22:25:38");
+    expect(gameMaster.timestamp).toBe("2026-12-13 21:54:36");
     expect(manifest.dataVersion).toBe(gameMaster.timestamp);
   });
 
@@ -102,11 +102,10 @@ describe("active Season 29 bundle", () => {
     expect(megaGreat.find((entry) => entry.speciesId === "slowbro_mega")?.moveset).toContain("CHILLING_WATER_PLUS");
   });
 
-  it("records Whiscash's ranking changes in both Great League formats", () => {
-    expect(updateReview.species.whiscash).toMatchObject({
+  it("records Mega Absol's Mega Master League ranking change", () => {
+    expect(updateReview.species.absol_mega).toMatchObject({
       rankings: {
-        "great-league": { before: 479, after: 461 },
-        "mega-great-league": { before: 500, after: 483 },
+        "mega-master-league": { before: 280, after: 279 },
       },
     });
   });
