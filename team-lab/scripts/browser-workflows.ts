@@ -773,11 +773,14 @@ class BrowserWorkflow {
   }
 
   async setViewport(width: number, height = 900): Promise<void> {
+    const mobile = width <= 520;
+    // Native scrollbars can expand the emulated layout viewport and clip fixed navigation.
+    await this.client.call("Emulation.setScrollbarsHidden", { hidden: mobile });
     await this.client.call("Emulation.setDeviceMetricsOverride", {
       width,
       height,
       deviceScaleFactor: 1,
-      mobile: width <= 520,
+      mobile,
     });
   }
 
@@ -844,6 +847,7 @@ class BrowserWorkflow {
       media: "",
     });
     await this.client.call("Emulation.clearDeviceMetricsOverride");
+    await this.client.call("Emulation.setScrollbarsHidden", { hidden: false });
     return image;
   }
 
@@ -1239,7 +1243,7 @@ async function assertBuildTarget(
   invariant(
     productionState.dataHealthIndicators === 0 &&
       productionState.diagnosticsLinks === 0 &&
-      productionState.favicon.endsWith("/favicon-48x48.png?v=1.5.3") &&
+      productionState.favicon.endsWith("/favicon-48x48.png?v=1.5.4") &&
       productionState.visibleVersions.includes(`v${release.appVersion ?? ""}`),
     `Production exposed diagnostics navigation: ${JSON.stringify(productionState)}.`,
   );
@@ -3394,7 +3398,7 @@ async function runReleaseNotesWorkflow(browser: BrowserWorkflow, visual: VisualR
     ...document.querySelectorAll(".release-note__heading h2")
   ].map((heading) => heading.textContent?.trim() ?? "")`);
   invariant(
-    releaseHeadings[0] === "Release v1.5.3" &&
+    releaseHeadings[0] === "Release v1.5.4" &&
       releaseHeadings.at(-1) === "Release v0.0.1" &&
       releaseHeadings.indexOf("Release v0.0.10") <
         releaseHeadings.indexOf("Release v0.0.9"),
