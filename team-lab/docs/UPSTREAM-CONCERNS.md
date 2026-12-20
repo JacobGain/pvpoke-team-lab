@@ -3,7 +3,7 @@
 ## Minior Core → Meteor form-level decrement
 
 The fixed-input reproducer still observes the whole-level decrement in
-TeamLab 1.5.4, with PvPoke pinned at
+TeamLab 1.5.3, with PvPoke pinned at
 `175bbf4794ca925842c0f65d02f71ffd24e22a1d`.
 
 Source: `public/vendor/pvpoke/js/pokemon/Pokemon.js`, `getFormStats`, at the

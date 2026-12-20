@@ -1,6 +1,5 @@
 # Release v1.5.4
 
-## PvPoke data verification
+## Mobile visual testing
 
-- Verified that the December 13 PvPoke snapshot bundled in TeamLab is still current on PvPoke’s master branch.
-- Roster Updates continues to show the December 9 to December 13 comparison, including the Mega Master League ranking changes.
+- Stabilized narrow-screen visual checks so the dashboard and bottom navigation are captured at the intended viewport size.
