@@ -1,5 +1,13 @@
 # PvPoke Asset Maintenance
 
+## TeamLab 1.5.5 refresh
+
+The December 23 Game Master adds Mega Froslass and five moves. Mega Manectric
+and Mega Glalie gain Super Mega status and extra Charged Attacks. All three
+Mega League overall rankings changed. The bundled Pokémon engine uses
+Silvally's primary type for Multi-Attack. The roster comparison covers the
+December 13 and December 23 snapshots across all six TeamLab formats.
+
 ## TeamLab 1.5.3 refresh
 
 The December 13 snapshot moves 119 Pokémon in the Mega Master League rankings
@@ -99,9 +107,9 @@ three supported open leagues and their Mega variants.
 
 The active season is **Season 29 — Daydream Destinations**. `src/pvpoke/season.ts`
 sets the active branch to `master` and the reviewed source revision to
-`175bbf4794ca925842c0f65d02f71ffd24e22a1d` (Game Master dated December 13, 2026).
+`0af1aa7832c1ac5b26343037ade2a4fbe7194fbb` (Game Master dated December 23, 2026).
 `UPSTREAM_COMPARISON_COMMIT` is the outgoing revision,
-`1f32c43c31d7beb7c88889c9f1bd7504921d6a80` (December 9, 2026).
+`175bbf4794ca925842c0f65d02f71ffd24e22a1d` (December 13, 2026).
 
 These pins have different jobs: the active revision supplies runtime assets;
 the outgoing revision supplies the baseline for roster update comparisons.

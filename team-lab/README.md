@@ -121,7 +121,7 @@ for its mapping and review contract.
 
 ## Updating PvPoke data and engine files
 
-TeamLab 1.5.4 uses Season 29, Daydream Destinations. Runtime assets come from the
+TeamLab 1.5.5 uses Season 29, Daydream Destinations. Runtime assets come from the
 explicit active pin in `src/pvpoke/season.ts`, not automatically from the latest
 fetch or the root `src/` tree. `UPSTREAM_COMPARISON_COMMIT` retains the outgoing
 pin for the roster update review.
@@ -173,6 +173,7 @@ the performance budget.
 ## Documentation
 
 - [Release notes archive and release workflow](docs/RELEASES.md)
+- [1.5.5 release notes](docs/RELEASE-1.5.5.md)
 - [1.5.4 release notes](docs/RELEASE-1.5.4.md)
 - [1.5.3 release notes](docs/RELEASE-1.5.3.md)
 - [1.4.1 release notes](docs/RELEASE-1.4.1.md)

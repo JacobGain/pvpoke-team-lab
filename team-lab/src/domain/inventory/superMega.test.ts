@@ -58,7 +58,7 @@ describe("Super Mega build contracts", () => {
     const build = createMetaDefaultBuild(greatCatalog.entries.find(entry => entry.speciesId === sableye.speciesId)!)!;
     expect(build).toMatchObject({ megaLevel: 4, level: 29, extraChargedMoveId: "NIGHT_SHADE_PLUS" });
     expect(build.chargedMoveIds).toHaveLength(2);
-    expect(greatCatalog.entries.find(entry => entry.speciesId === sableye.speciesId)?.ranking?.moveUsage?.extraChargedMoves).toContainEqual({ moveId: "NIGHT_SHADE_PLUS", uses: 31116 });
+    expect(greatCatalog.entries.find(entry => entry.speciesId === sableye.speciesId)?.ranking?.moveUsage?.extraChargedMoves).toContainEqual({ moveId: "NIGHT_SHADE_PLUS", uses: 31144 });
     expect(sableye.chargedMoves.some(move => move.id === build.extraChargedMoveId)).toBe(false);
     expect(sableye.extraChargedMoves?.[0]?.isMegaMove).toBe(true);
     expect(createMetaDefaultBuild(sableye)).toMatchObject({ level: 50, megaLevel: 4, extraChargedMoveId: "NIGHT_SHADE_PLUS" });
@@ -96,9 +96,11 @@ describe("Super Mega build contracts", () => {
   });
 
   it("keeps historical migration defaults pinned and caps non-Super builds independently", () => {
+    const laterMegaForms = new Set(["clefable_mega", "froslass_mega"]);
+    const laterSuperMegaUpgrades = new Set(["slowbro_mega", "glalie_mega", "manectric_mega"]);
     expect(LEGACY_MEGA_LEVELS).toEqual(Object.fromEntries(gameMaster.pokemon
-      .filter(pokemon => pokemon.tags?.includes("mega") && pokemon.speciesId !== "clefable_mega")
-      .map(pokemon => [pokemon.speciesId, pokemon.speciesId !== "slowbro_mega" && pokemon.tags?.includes("supermega") ? 4 : 3])));
+      .filter(pokemon => pokemon.tags?.includes("mega") && !laterMegaForms.has(pokemon.speciesId))
+      .map(pokemon => [pokemon.speciesId, !laterSuperMegaUpgrades.has(pokemon.speciesId) && pokemon.tags?.includes("supermega") ? 4 : 3])));
     expect(LEGACY_MEGA_LEVELS.slowbro_mega).toBe(3);
     expect(createMetaDefaultBuild(catalog.entries.find(entry => entry.speciesId === "slowbro_mega")!))
       .toMatchObject({ megaLevel: 4, extraChargedMoveId: "CHILLING_WATER_PLUS" });

@@ -56,7 +56,7 @@ function createMove(
   return Object.freeze({
     id: move.moveId,
     name: move.name,
-    type: move.type,
+    type: move.moveId === "MULTI_ATTACK" ? (pokemon.types[0] ?? move.type) : move.type,
     kind,
     power: move.power,
     energy: move.energy,
