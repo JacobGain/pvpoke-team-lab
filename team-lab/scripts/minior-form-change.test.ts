@@ -26,6 +26,6 @@ describe("tracked upstream Minior form-level concern", () => {
     expect(observed.atk).toBe(core.getCPMByLevel(37.5) * (meteor.attack + 15));
     // This records upstream behavior. It does not endorse the calculation or
     // patch the pinned engine to claim independently verified game mechanics.
-    expect(engine.provenance.upstreamCommit).toBe("175bbf4794ca925842c0f65d02f71ffd24e22a1d");
+    expect(engine.provenance.upstreamCommit).toBe("0af1aa7832c1ac5b26343037ade2a4fbe7194fbb");
   });
 });

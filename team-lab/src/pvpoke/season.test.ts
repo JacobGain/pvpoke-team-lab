@@ -22,7 +22,7 @@ describe("active Season 29 bundle", () => {
   });
   it("identifies the pinned Daydream Destinations revision", () => {
     expect(manifest.season).toEqual(ACTIVE_SEASON);
-    expect(gameMaster.timestamp).toBe("2026-12-13 21:54:36");
+    expect(gameMaster.timestamp).toBe("2026-12-23 01:49:20");
     expect(manifest.dataVersion).toBe(gameMaster.timestamp);
   });
 
@@ -105,7 +105,7 @@ describe("active Season 29 bundle", () => {
   it("records Mega Absol's Mega Master League ranking change", () => {
     expect(updateReview.species.absol_mega).toMatchObject({
       rankings: {
-        "mega-master-league": { before: 280, after: 279 },
+        "mega-master-league": { before: 279, after: 283 },
       },
     });
   });
