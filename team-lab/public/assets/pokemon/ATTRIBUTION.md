@@ -9,7 +9,7 @@ Generated from PokeAPI/sprites revision `8dfa3d97e953caaafaafd4963eff7621811af08
 - PokeMiners states that its mined image contents remain property of The Pokémon Company and Niantic.
 - Pokémon and Pokémon character names are trademarks of Nintendo.
 
-Manifest SHA-256: `a24add448719a678e5ed9b5afe98f2b6334c7adabb2636e20f98ffae0e780b8e`
+Manifest SHA-256: `f1580c18bd619552d51f0500ae8428731cf64e224b4b38e24b36471a3faa1d3a`
 
 ## Intentional base-art fallbacks
 

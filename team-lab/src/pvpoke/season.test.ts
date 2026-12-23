@@ -22,7 +22,7 @@ describe("active Season 29 bundle", () => {
   });
   it("identifies the pinned Daydream Destinations revision", () => {
     expect(manifest.season).toEqual(ACTIVE_SEASON);
-    expect(gameMaster.timestamp).toBe("2026-12-13 21:54:36");
+    expect(gameMaster.timestamp).toBe("2026-12-23 01:49:20");
     expect(manifest.dataVersion).toBe(gameMaster.timestamp);
   });
 
@@ -105,7 +105,7 @@ describe("active Season 29 bundle", () => {
   it("records Mega Absol's Mega Master League ranking change", () => {
     expect(updateReview.species.absol_mega).toMatchObject({
       rankings: {
-        "mega-master-league": { before: 280, after: 279 },
+        "mega-master-league": { before: 279, after: 283 },
       },
     });
   });
@@ -114,6 +114,14 @@ describe("active Season 29 bundle", () => {
     expect(gameMaster.pokemon.find(entry => entry.speciesId === "swalotm")?.tags).toContain("duplicateeuic");
     const catalog = buildPokemonCatalog(gameMasterSchema.parse(gameMaster), rankingCollectionSchema.parse(great), []);
     expect(catalog.entries.filter(entry => entry.speciesName === "Swalot").map(entry => entry.speciesId)).toEqual(["swalot"]);
+  });
+
+  it("shows Multi-Attack with each Silvally form's battle type", () => {
+    const catalog = buildPokemonCatalog(gameMasterSchema.parse(gameMaster), rankingCollectionSchema.parse(great), []);
+    for (const [speciesId, type] of [["silvally", "normal"], ["silvally_bug", "bug"]]) {
+      const entry = catalog.entries.find(pokemon => pokemon.speciesId === speciesId);
+      expect(entry?.chargedMoves.find(move => move.id === "MULTI_ATTACK")?.type).toBe(type);
+    }
   });
 
   it("ships the matching rankings for every supported league", () => {

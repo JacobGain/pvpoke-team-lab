@@ -1,7 +1,7 @@
 {
   "fixtureVersion": 1,
   "provenance": {
-    "upstreamCommit": "175bbf4794ca925842c0f65d02f71ffd24e22a1d",
+    "upstreamCommit": "0af1aa7832c1ac5b26343037ade2a4fbe7194fbb",
     "scripts": [
       {
         "path": "js/battle/DamageCalculator.js",
@@ -33,14 +33,14 @@
       },
       {
         "path": "js/pokemon/Pokemon.js",
-        "sha256": "a3646035edfe30e8136e8121ed3981aec2bcf094dca582354234b79eca34321e"
+        "sha256": "8839e94c2efddb03980164b05db17a994e687ada38b808f7cdfc2632cbabdc80"
       },
       {
         "path": "js/battle/rankers/TeamRanker.js",
         "sha256": "e5e7b41014a1db8e46bebd0ab52f406670904f6d0c5495a11229dfed99eac42e"
       }
     ],
-    "gameMasterSha256": "68308dc5a862595c6b6a51ab4397201f2e1a1714a3c0609c6e50f1c60e4bf8e1"
+    "gameMasterSha256": "acd72d71f1c1fb14b923c976151c46c9fc6f509396f90d4d53fb4746873a5c82"
   },
   "fixtures": [
     {
@@ -98,7 +98,7 @@
             "shields": 1
           }
         ],
-        "dataVersion": "2026-12-13 21:54:36"
+        "dataVersion": "2026-12-23 01:49:20"
       },
       "expected": {
         "winner": 1,
@@ -183,7 +183,7 @@
             "shields": 1
           }
         ],
-        "dataVersion": "2026-12-13 21:54:36"
+        "dataVersion": "2026-12-23 01:49:20"
       },
       "expected": {
         "winner": 1,
@@ -268,7 +268,7 @@
             "shields": 1
           }
         ],
-        "dataVersion": "2026-12-13 21:54:36"
+        "dataVersion": "2026-12-23 01:49:20"
       },
       "expected": {
         "winner": 1,
@@ -353,7 +353,7 @@
             "shields": 1
           }
         ],
-        "dataVersion": "2026-12-13 21:54:36"
+        "dataVersion": "2026-12-23 01:49:20"
       },
       "expected": {
         "winner": 1,
@@ -438,7 +438,7 @@
             "shields": 1
           }
         ],
-        "dataVersion": "2026-12-13 21:54:36"
+        "dataVersion": "2026-12-23 01:49:20"
       },
       "expected": {
         "winner": 1,
@@ -523,7 +523,7 @@
             "shields": 1
           }
         ],
-        "dataVersion": "2026-12-13 21:54:36"
+        "dataVersion": "2026-12-23 01:49:20"
       },
       "expected": {
         "winner": 1,
@@ -608,7 +608,7 @@
             "shields": 1
           }
         ],
-        "dataVersion": "2026-12-13 21:54:36"
+        "dataVersion": "2026-12-23 01:49:20"
       },
       "expected": {
         "winner": 1,
@@ -693,7 +693,7 @@
             "shields": 1
           }
         ],
-        "dataVersion": "2026-12-13 21:54:36"
+        "dataVersion": "2026-12-23 01:49:20"
       },
       "expected": {
         "winner": 1,
@@ -778,7 +778,7 @@
             "shields": 1
           }
         ],
-        "dataVersion": "2026-12-13 21:54:36"
+        "dataVersion": "2026-12-23 01:49:20"
       },
       "expected": {
         "winner": 0,
@@ -863,7 +863,7 @@
             "shields": 1
           }
         ],
-        "dataVersion": "2026-12-13 21:54:36"
+        "dataVersion": "2026-12-23 01:49:20"
       },
       "expected": {
         "winner": 0,
@@ -948,7 +948,7 @@
             "shields": 1
           }
         ],
-        "dataVersion": "2026-12-13 21:54:36"
+        "dataVersion": "2026-12-23 01:49:20"
       },
       "expected": {
         "winner": 0,
@@ -1033,7 +1033,7 @@
             "shields": 1
           }
         ],
-        "dataVersion": "2026-12-13 21:54:36"
+        "dataVersion": "2026-12-23 01:49:20"
       },
       "expected": {
         "winner": 0,
@@ -1118,7 +1118,7 @@
             "shields": 1
           }
         ],
-        "dataVersion": "2026-12-13 21:54:36"
+        "dataVersion": "2026-12-23 01:49:20"
       },
       "expected": {
         "winner": 0,
@@ -1203,7 +1203,7 @@
             "shields": 1
           }
         ],
-        "dataVersion": "2026-12-13 21:54:36"
+        "dataVersion": "2026-12-23 01:49:20"
       },
       "expected": {
         "winner": 0,
@@ -1288,7 +1288,7 @@
             "shields": 1
           }
         ],
-        "dataVersion": "2026-12-13 21:54:36"
+        "dataVersion": "2026-12-23 01:49:20"
       },
       "expected": {
         "winner": 0,
@@ -1373,7 +1373,7 @@
             "shields": 1
           }
         ],
-        "dataVersion": "2026-12-13 21:54:36"
+        "dataVersion": "2026-12-23 01:49:20"
       },
       "expected": {
         "winner": 0,
@@ -1458,7 +1458,7 @@
             "shields": 1
           }
         ],
-        "dataVersion": "2026-12-13 21:54:36"
+        "dataVersion": "2026-12-23 01:49:20"
       },
       "expected": {
         "winner": 0,
@@ -1543,7 +1543,7 @@
             "shields": 1
           }
         ],
-        "dataVersion": "2026-12-13 21:54:36"
+        "dataVersion": "2026-12-23 01:49:20"
       },
       "expected": {
         "winner": 0,
@@ -1628,7 +1628,7 @@
             "shields": 1
           }
         ],
-        "dataVersion": "2026-12-13 21:54:36"
+        "dataVersion": "2026-12-23 01:49:20"
       },
       "expected": {
         "winner": 0,
@@ -1713,7 +1713,7 @@
             "shields": 1
           }
         ],
-        "dataVersion": "2026-12-13 21:54:36"
+        "dataVersion": "2026-12-23 01:49:20"
       },
       "expected": {
         "winner": 0,
@@ -1770,6 +1770,7 @@
                 "DRAIN_PUNCH",
                 "ICE_BEAM"
               ],
+              "extraChargedMoveId": "CHILLING_WATER_PLUS",
               "isShadow": false,
               "source": "meta-default"
             },
@@ -1797,31 +1798,31 @@
             "shields": 1
           }
         ],
-        "dataVersion": "2026-12-13 21:54:36"
+        "dataVersion": "2026-12-23 01:49:20"
       },
       "expected": {
         "winner": 0,
         "turnsToWin": [
           0,
-          52
+          48
         ],
         "combatants": [
           {
             "index": 0,
             "speciesId": "slowbro_mega",
-            "battleRating": 768,
-            "remainingHp": 81,
+            "battleRating": 781,
+            "remainingHp": 85,
             "maximumHp": 151,
-            "remainingEnergy": 19,
+            "remainingEnergy": 5,
             "remainingShields": 0
           },
           {
             "index": 1,
             "speciesId": "azumarill",
-            "battleRating": 231,
+            "battleRating": 218,
             "remainingHp": 0,
             "maximumHp": 201,
-            "remainingEnergy": 45,
+            "remainingEnergy": 23,
             "remainingShields": 0
           }
         ]
@@ -1854,6 +1855,7 @@
                 "DRAIN_PUNCH",
                 "ICE_BEAM"
               ],
+              "extraChargedMoveId": "CHILLING_WATER_PLUS",
               "isShadow": false,
               "source": "meta-default"
             },
@@ -1881,31 +1883,31 @@
             "shields": 1
           }
         ],
-        "dataVersion": "2026-12-13 21:54:36"
+        "dataVersion": "2026-12-23 01:49:20"
       },
       "expected": {
         "winner": 0,
         "turnsToWin": [
           0,
-          52
+          48
         ],
         "combatants": [
           {
             "index": 0,
             "speciesId": "slowbro_mega",
-            "battleRating": 768,
-            "remainingHp": 81,
+            "battleRating": 781,
+            "remainingHp": 85,
             "maximumHp": 151,
-            "remainingEnergy": 19,
+            "remainingEnergy": 5,
             "remainingShields": 0
           },
           {
             "index": 1,
             "speciesId": "azumarill",
-            "battleRating": 231,
+            "battleRating": 218,
             "remainingHp": 0,
             "maximumHp": 201,
-            "remainingEnergy": 45,
+            "remainingEnergy": 23,
             "remainingShields": 0
           }
         ]
@@ -1938,6 +1940,7 @@
                 "DRAIN_PUNCH",
                 "ICE_BEAM"
               ],
+              "extraChargedMoveId": "CHILLING_WATER_PLUS",
               "isShadow": false,
               "source": "meta-default"
             },
@@ -1965,31 +1968,31 @@
             "shields": 1
           }
         ],
-        "dataVersion": "2026-12-13 21:54:36"
+        "dataVersion": "2026-12-23 01:49:20"
       },
       "expected": {
         "winner": 0,
         "turnsToWin": [
           0,
-          52
+          48
         ],
         "combatants": [
           {
             "index": 0,
             "speciesId": "slowbro_mega",
-            "battleRating": 768,
-            "remainingHp": 81,
+            "battleRating": 781,
+            "remainingHp": 85,
             "maximumHp": 151,
-            "remainingEnergy": 19,
+            "remainingEnergy": 5,
             "remainingShields": 0
           },
           {
             "index": 1,
             "speciesId": "azumarill",
-            "battleRating": 231,
+            "battleRating": 218,
             "remainingHp": 0,
             "maximumHp": 201,
-            "remainingEnergy": 45,
+            "remainingEnergy": 23,
             "remainingShields": 0
           }
         ]
@@ -2022,6 +2025,7 @@
                 "DRAIN_PUNCH",
                 "ICE_BEAM"
               ],
+              "extraChargedMoveId": "CHILLING_WATER_PLUS",
               "isShadow": false,
               "source": "meta-default"
             },
@@ -2049,31 +2053,31 @@
             "shields": 1
           }
         ],
-        "dataVersion": "2026-12-13 21:54:36"
+        "dataVersion": "2026-12-23 01:49:20"
       },
       "expected": {
         "winner": 0,
         "turnsToWin": [
           0,
-          52
+          48
         ],
         "combatants": [
           {
             "index": 0,
             "speciesId": "slowbro_mega",
-            "battleRating": 768,
-            "remainingHp": 81,
+            "battleRating": 781,
+            "remainingHp": 85,
             "maximumHp": 151,
-            "remainingEnergy": 19,
+            "remainingEnergy": 5,
             "remainingShields": 0
           },
           {
             "index": 1,
             "speciesId": "azumarill",
-            "battleRating": 231,
+            "battleRating": 218,
             "remainingHp": 0,
             "maximumHp": 201,
-            "remainingEnergy": 45,
+            "remainingEnergy": 23,
             "remainingShields": 0
           }
         ]
@@ -2134,7 +2138,7 @@
             "shields": 1
           }
         ],
-        "dataVersion": "2026-12-13 21:54:36"
+        "dataVersion": "2026-12-23 01:49:20"
       },
       "expected": {
         "winner": 0,
@@ -2219,7 +2223,7 @@
             "shields": 1
           }
         ],
-        "dataVersion": "2026-12-13 21:54:36"
+        "dataVersion": "2026-12-23 01:49:20"
       },
       "expected": {
         "winner": 0,
@@ -2304,7 +2308,7 @@
             "shields": 1
           }
         ],
-        "dataVersion": "2026-12-13 21:54:36"
+        "dataVersion": "2026-12-23 01:49:20"
       },
       "expected": {
         "winner": 0,
@@ -2389,7 +2393,7 @@
             "shields": 1
           }
         ],
-        "dataVersion": "2026-12-13 21:54:36"
+        "dataVersion": "2026-12-23 01:49:20"
       },
       "expected": {
         "winner": 0,
@@ -2474,7 +2478,7 @@
             "shields": 1
           }
         ],
-        "dataVersion": "2026-12-13 21:54:36"
+        "dataVersion": "2026-12-23 01:49:20"
       },
       "expected": {
         "winner": 0,
@@ -2559,7 +2563,7 @@
             "shields": 1
           }
         ],
-        "dataVersion": "2026-12-13 21:54:36"
+        "dataVersion": "2026-12-23 01:49:20"
       },
       "expected": {
         "winner": 0,
@@ -2644,7 +2648,7 @@
             "shields": 1
           }
         ],
-        "dataVersion": "2026-12-13 21:54:36"
+        "dataVersion": "2026-12-23 01:49:20"
       },
       "expected": {
         "winner": 0,
@@ -2729,7 +2733,7 @@
             "shields": 1
           }
         ],
-        "dataVersion": "2026-12-13 21:54:36"
+        "dataVersion": "2026-12-23 01:49:20"
       },
       "expected": {
         "winner": 0,
@@ -2814,7 +2818,7 @@
             "shields": 1
           }
         ],
-        "dataVersion": "2026-12-13 21:54:36"
+        "dataVersion": "2026-12-23 01:49:20"
       },
       "expected": {
         "winner": 0,
@@ -2899,7 +2903,7 @@
             "shields": 1
           }
         ],
-        "dataVersion": "2026-12-13 21:54:36"
+        "dataVersion": "2026-12-23 01:49:20"
       },
       "expected": {
         "winner": 0,
@@ -2984,7 +2988,7 @@
             "shields": 1
           }
         ],
-        "dataVersion": "2026-12-13 21:54:36"
+        "dataVersion": "2026-12-23 01:49:20"
       },
       "expected": {
         "winner": 0,
@@ -3069,7 +3073,7 @@
             "shields": 1
           }
         ],
-        "dataVersion": "2026-12-13 21:54:36"
+        "dataVersion": "2026-12-23 01:49:20"
       },
       "expected": {
         "winner": 0,
