@@ -1652,6 +1652,11 @@ export const pokemonSpriteManifest: Readonly<
     "pokeApiId": 478,
     "match": "exact"
   },
+  "froslass_mega": {
+    "path": "/assets/pokemon/10285.webp",
+    "pokeApiId": 10285,
+    "match": "exact"
+  },
   "frosmoth": {
     "path": "/assets/pokemon/873.webp",
     "pokeApiId": 873,
