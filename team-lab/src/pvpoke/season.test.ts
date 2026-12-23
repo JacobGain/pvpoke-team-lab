@@ -116,6 +116,14 @@ describe("active Season 29 bundle", () => {
     expect(catalog.entries.filter(entry => entry.speciesName === "Swalot").map(entry => entry.speciesId)).toEqual(["swalot"]);
   });
 
+  it("shows Multi-Attack with each Silvally form's battle type", () => {
+    const catalog = buildPokemonCatalog(gameMasterSchema.parse(gameMaster), rankingCollectionSchema.parse(great), []);
+    for (const [speciesId, type] of [["silvally", "normal"], ["silvally_bug", "bug"]]) {
+      const entry = catalog.entries.find(pokemon => pokemon.speciesId === speciesId);
+      expect(entry?.chargedMoves.find(move => move.id === "MULTI_ATTACK")?.type).toBe(type);
+    }
+  });
+
   it("ships the matching rankings for every supported league", () => {
     expect(great[0]?.speciesId).toBe("melmetal");
     expect(ultra[0]?.speciesId).toBe("tinkaton");
